@@ -1,0 +1,98 @@
+[
+  {
+    "pasangan": "charcoal di atas ivory (teks utama)",
+    "fg": "#2B2B28",
+    "bg": "#FAF7F0",
+    "rasio": 13.27
+  },
+  {
+    "pasangan": "charcoal di atas paper (teks kartu)",
+    "fg": "#2B2B28",
+    "bg": "#FDFBF7",
+    "rasio": 13.74
+  },
+  {
+    "pasangan": "charcoal di atas beige",
+    "fg": "#2B2B28",
+    "bg": "#E7DECF",
+    "rasio": 10.65
+  },
+  {
+    "pasangan": "stone_text di atas ivory (teks sekunder)",
+    "fg": "#6B6963",
+    "bg": "#FAF7F0",
+    "rasio": 5.13
+  },
+  {
+    "pasangan": "stone_text di atas paper (teks sekunder)",
+    "fg": "#6B6963",
+    "bg": "#FDFBF7",
+    "rasio": 5.31
+  },
+  {
+    "pasangan": "ivory di atas forest (teks tombol)",
+    "fg": "#FAF7F0",
+    "bg": "#2E4B3F",
+    "rasio": 8.94
+  },
+  {
+    "pasangan": "forest di atas ivory (heading)",
+    "fg": "#2E4B3F",
+    "bg": "#FAF7F0",
+    "rasio": 8.94
+  },
+  {
+    "pasangan": "forest di atas paper (heading)",
+    "fg": "#2E4B3F",
+    "bg": "#FDFBF7",
+    "rasio": 9.26
+  },
+  {
+    "pasangan": "forest di atas beige",
+    "fg": "#2E4B3F",
+    "bg": "#E7DECF",
+    "rasio": 7.18
+  },
+  {
+    "pasangan": "ivory di atas danger (badge bahaya)",
+    "fg": "#FAF7F0",
+    "bg": "#A8443C",
+    "rasio": 5.52
+  },
+  {
+    "pasangan": "ivory di atas success (badge sukses)",
+    "fg": "#FAF7F0",
+    "bg": "#3F7D55",
+    "rasio": 4.59
+  },
+  {
+    "pasangan": "charcoal di atas warning",
+    "fg": "#2B2B28",
+    "bg": "#C69A2D",
+    "rasio": 5.45
+  },
+  {
+    "pasangan": "danger di atas paper (teks alert)",
+    "fg": "#A8443C",
+    "bg": "#FDFBF7",
+    "rasio": 5.71
+  },
+  {
+    "pasangan": "success di atas paper (teks alert)",
+    "fg": "#3F7D55",
+    "bg": "#FDFBF7",
+    "rasio": 4.75
+  },
+  {
+    "pasangan": "mist_text di atas paper (aksen teks)",
+    "fg": "#4E7490",
+    "bg": "#FDFBF7",
+    "rasio": 4.81
+  },
+  {
+    "pasangan": "mist di atas paper (elemen grafik, bukan teks)",
+    "fg": "#7C9AB0",
+    "bg": "#FDFBF7",
+    "rasio": 2.86
+  }
+]

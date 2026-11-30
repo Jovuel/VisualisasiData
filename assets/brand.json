@@ -1,0 +1,41 @@
+{
+  "palette": {
+    "ivory": "#FAF7F0",
+    "paper": "#FDFBF7",
+    "forest": "#2E4B3F",
+    "sage": "#8AA189",
+    "charcoal": "#2B2B28",
+    "stone": "#8C8A84",
+    "stone_text": "#6B6963",
+    "beige": "#E7DECF",
+    "mist": "#7C9AB0",
+    "mist_text": "#4E7490",
+    "line": "#DDD6C9",
+    "success": "#3F7D55",
+    "warning": "#C69A2D",
+    "danger": "#A8443C"
+  },
+  "meta": {
+    "brand": "KAZE no NIWA",
+    "tagline": "Seasonal Garden Dining",
+    "concept": "Japanese contemporary dining dengan estetika editorial minimalis",
+    "typography": {
+      "heading": "Noto Serif SC (editorial serif)",
+      "body": "Carlito / Noto Sans SC (sans-serif modern)",
+      "numeric": "tabular lining, ribuan titik"
+    },
+    "spacing_scale": [
+      4,
+      8,
+      16,
+      24,
+      32,
+      48
+    ],
+    "radius": {
+      "sm": 6,
+      "md": 12,
+      "lg": 20
+    }
+  }
+}

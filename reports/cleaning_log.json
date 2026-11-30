@@ -1,0 +1,121 @@
+{
+  "steps": [
+    {
+      "langkah": "Duplikasi baris orders",
+      "sebelum": 3199,
+      "sesudah": 3184,
+      "penjelasan": "15 baris duplikat persis dihapus dengan drop_duplicates()"
+    },
+    {
+      "langkah": "Format waktu tidak konsisten",
+      "sebelum": 3184,
+      "sesudah": 3184,
+      "penjelasan": "ketiga format (ISO, YYYY/MM/DD, DD-Mon-YYYY) diparse ke datetime dengan daftar format eksplisit"
+    },
+    {
+      "langkah": "Label kanal tidak konsisten",
+      "sebelum": 150,
+      "sesudah": 0,
+      "penjelasan": "normalisasi ke tiga label kanonik: Dine-in, Takeaway, Delivery (strip dan lowercase)"
+    },
+    {
+      "langkah": "Outlier waktu persiapan",
+      "sebelum": 3184,
+      "sesudah": 3175,
+      "penjelasan": "9 baris prep_actual_min > 150 menit dihapus (nilai fisis tidak mungkin) dan berlanjut ke order_items terkait"
+    },
+    {
+      "langkah": "Nilai kosong party_size",
+      "sebelum": 108,
+      "sesudah": 0,
+      "penjelasan": "diimputasi dengan modus kanal Takeaway (1); takeaway tidak merekam jumlah orang secara konsisten"
+    },
+    {
+      "langkah": "Nilai kosong payment_method",
+      "sebelum": 0,
+      "sesudah": 0,
+      "penjelasan": "diimputasi dengan modus metode pembayaran kanal terkait (tidak ada kasus)"
+    },
+    {
+      "langkah": "Duplikasi baris order_items",
+      "sebelum": 8675,
+      "sesudah": 8646,
+      "penjelasan": "29 baris duplikat dihapus"
+    },
+    {
+      "langkah": "Tipe data harga salah",
+      "sebelum": 60,
+      "sesudah": 0,
+      "penjelasan": "nilai teks dengan simbol mata uang dan pemisah ribuan diparse menjadi numerik"
+    },
+    {
+      "langkah": "Qty negatif tidak wajar",
+      "sebelum": 8646,
+      "sesudah": 8638,
+      "penjelasan": "8 baris qty <= 0 dihapus"
+    },
+    {
+      "langkah": "Integritas referensial order_items",
+      "sebelum": 8638,
+      "sesudah": 8612,
+      "penjelasan": "26 baris merujuk order yang dihapus ikut dihapus"
+    },
+    {
+      "langkah": "Duplikasi baris feedback",
+      "sebelum": 1600,
+      "sesudah": 1592,
+      "penjelasan": "8 baris duplikat dihapus"
+    },
+    {
+      "langkah": "Format rating tidak konsisten",
+      "sebelum": 45,
+      "sesudah": 0,
+      "penjelasan": "rating berupa teks dengan koma desimal (contoh 4,5) dinormalisasi ke numerik"
+    },
+    {
+      "langkah": "Komentar kosong",
+      "sebelum": 12,
+      "sesudah": 0,
+      "penjelasan": "diisi penanda '(tanpa komentar)' agar word cloud tidak melewatkan baris"
+    },
+    {
+      "langkah": "Integritas referensial feedback",
+      "sebelum": 1592,
+      "sesudah": 1585,
+      "penjelasan": "7 baris merujuk order yang dihapus ikut dihapus"
+    },
+    {
+      "langkah": "Tipe data harga menu salah",
+      "sebelum": 3,
+      "sesudah": 0,
+      "penjelasan": "tiga harga menu berformat teks mata uang diparse ke numerik"
+    },
+    {
+      "langkah": "Format stok tidak konsisten",
+      "sebelum": 44,
+      "sesudah": 0,
+      "penjelasan": "nilai stok dengan satuan tersisip (contoh 87,3 L) diparse ke numerik"
+    },
+    {
+      "langkah": "Nilai kosong reorder_level",
+      "sebelum": 6,
+      "sesudah": 0,
+      "penjelasan": "diimputasi 14% dari konsumsi periode, sesuai pola reorder_level pada item lain"
+    }
+  ],
+  "jumlah_baris_bersih": {
+    "orders": 3175,
+    "order_items": 8612,
+    "feedback": 1585,
+    "menu_cost": 42,
+    "inventory": 44,
+    "branches": 3,
+    "tables": 33,
+    "reservations": 507
+  },
+  "jumlah_baris_mentah": {
+    "orders": 3199,
+    "order_items": 8675,
+    "feedback": 1600
+  }
+}

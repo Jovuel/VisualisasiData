@@ -1,0 +1,43 @@
+menu_id,menu_name,category,price_jpy,food_cost_jpy,prep_target_min,is_signature,is_seasonal,food_cost_ratio
+MN-01,MASSHIRO Seasonal Set,Seasonal Collection,3200,960,25,1,1,0.3
+MN-02,Prema Premium Course,Seasonal Collection,5800,2030,40,1,1,0.35
+MN-03,Matsuri Grill Platter,Seasonal Collection,2980,1073,28,1,0,0.3601
+MN-04,Hana Sweets Set,Seasonal Collection,1680,504,12,1,1,0.3
+MN-05,Hakuto Kakigori Special,Seasonal Collection,¥780,610,8,0,1,0.7821
+MN-06,Sashimi Moriawase Omote,Sushi & Sashimi,1880,620,15,0,0,0.3298
+MN-07,Nigiri Selection 8-kan,Sushi & Sashimi,1680,540,12,0,0,0.3214
+MN-08,Barachirashi Bowl,Sushi & Sashimi,1480,470,10,0,0,0.3176
+MN-09,Tekka Maki Set,Sushi & Sashimi,980,300,8,0,0,0.3061
+MN-10,Buri Shabu Carpaccio,Sushi & Sashimi,1580,560,14,0,1,0.3544
+MN-11,Ebi Tempura Roll,Sushi & Sashimi,1180,430,12,0,0,0.3644
+MN-12,A5 Wagyu Mini Teppan,Sushi & Sashimi,"¥3,800",2890,18,0,0,0.7605
+MN-13,Hana Don,Don & Menrui,1180,400,12,0,0,0.339
+MN-14,Kaze Unagi Don,Don & Menrui,1780,620,13,0,0,0.3483
+MN-15,Niku Udon Okayama,Don & Menrui,1080,350,10,0,0,0.3241
+MN-16,Zaru Soba Seasonal,Don & Menrui,980,310,8,0,0,0.3163
+MN-17,Kaisen Ochazuke,Don & Menrui,1080,380,9,0,0,0.3519
+MN-18,Tendon Kaze,Don & Menrui,1380,470,12,0,0,0.3406
+MN-19,Sansho Tsukemen,Don & Menrui,1080,360,10,0,0,0.3333
+MN-20,Bizen-yaki Grilled Buri,Yakimono,1680,610,18,0,1,0.3631
+MN-21,Tebasaki Sansho Yaki,Yakimono,880,290,14,0,0,0.3295
+MN-22,Nasu Dengaku,Yakimono,780,240,10,0,0,0.3077
+MN-23,Okaka Yakionigiri,Yakimono,520,150,7,0,0,0.2885
+MN-24,Gyutan Shio Yaki,Yakimono,"¥1,380",480,15,0,0,0.3478
+MN-25,Edamame Yuzu-shio,Otsumami,480,120,5,0,0,0.25
+MN-26,Chawanmushi Okayama,Otsumami,680,210,12,0,0,0.3088
+MN-27,Age-dashi Tofu,Otsumami,680,220,10,0,0,0.3235
+MN-28,Sunomono Momotaro,Otsumami,580,180,6,0,0,0.3103
+MN-29,Bizen Tsukemono Mori,Otsumami,520,150,4,0,0,0.2885
+MN-30,Hiyaoroshi Tofu Salad,Otsumami,780,260,8,0,0,0.3333
+MN-31,Hakuto Parfait,Kissaten,980,330,7,0,1,0.3367
+MN-32,Muscat Jelly Anmitsu,Kissaten,880,290,6,0,1,0.3295
+MN-33,Hojicha Pudding,Kissaten,680,200,5,0,0,0.2941
+MN-34,Warabimochi Kinako,Kissaten,680,210,5,0,0,0.3088
+MN-35,Seasonal Gateau Chocolat,Kissaten,780,250,5,0,1,0.3205
+MN-36,Hakuto Roll,Kissaten,880,300,6,0,1,0.3409
+MN-37,Hojicha Latte,Nomimono,620,180,5,0,0,0.2903
+MN-38,Genmaicha Pot,Nomimono,520,130,4,0,0,0.25
+MN-39,Yuzu Sparkling,Nomimono,620,190,3,0,0,0.3065
+MN-40,Okayama Muscat Juice,Nomimono,680,210,3,0,0,0.3088
+MN-41,Shizuku Drip Coffee,Nomimono,580,160,5,0,0,0.2759
+MN-42,Junmai Sake Okayama Cup,Nomimono,700,280,2,0,0,0.4

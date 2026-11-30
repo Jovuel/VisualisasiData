@@ -1,0 +1,1601 @@
+feedback_id,order_id,rating,channel,comment
+FB-00001,ORD-00004,5.0,Dine-in,"gentle music, MASSHIRO set."
+FB-00002,ORD-00009,4.0,Dine-in,convenient.
+FB-00003,ORD-00010,3.0,Dine-in,near station.
+FB-00004,ORD-00013,3.0,Dine-in,convenient.
+FB-00005,ORD-00015,4.0,Dine-in,terrace.
+FB-00006,ORD-00016,5.0,Delivery,"quiet room, calm atmosphere."
+FB-00007,ORD-00018,4.0,Dine-in,decent portion.
+FB-00008,ORD-00020,5.0,Dine-in,"white peach parfait, great hojicha latte."
+FB-00009,ORD-00021,"4,0",Dine-in,beautiful plating.
+FB-00010,ORD-00024,4.0,Dine-in,white peach parfait.
+FB-00011,ORD-00028,4.0,Delivery,lovely garden vibe.
+FB-00012,ORD-00029,2.0,Dine-in,"small portion, slow kitchen."
+FB-00013,ORD-00034,5.0,Dine-in,"gentle music, serene."
+FB-00014,ORD-00035,5.0,Dine-in,"clean presentation, muscat jelly."
+FB-00015,ORD-00039,5.0,Dine-in,"gentle music, tea pairing."
+FB-00016,ORD-00042,4.0,Dine-in,weekend dinner.
+FB-00017,ORD-00045,3.0,Dine-in,decent portion.
+FB-00018,ORD-00046,5.0,Dine-in,"lovely garden vibe, seasonal course."
+FB-00019,ORD-00047,5.0,Delivery,"refined, muscat jelly."
+FB-00020,ORD-00049,4.0,Dine-in,muscat jelly.
+FB-00021,ORD-00050,5.0,Dine-in,"calm atmosphere, MASSHIRO set."
+FB-00022,ORD-00054,5.0,Dine-in,"soft light, friendly staff."
+FB-00023,ORD-00057,2.0,Dine-in,cold rice.
+FB-00024,ORD-00061,4.0,Delivery,clean presentation.
+FB-00025,ORD-00063,4.0,Dine-in,MASSHIRO set.
+FB-00026,ORD-00064,4.0,Dine-in,calm atmosphere.
+FB-00027,ORD-00065,4.0,Delivery,quiet room.
+FB-00028,ORD-00066,4.0,Dine-in,convenient.
+FB-00029,ORD-00067,5.0,Delivery,"friendly staff, serene."
+FB-00030,ORD-00068,4.0,Dine-in,good value.
+FB-00031,ORD-00069,3.0,Delivery,slow kitchen.
+FB-00032,ORD-00070,"4,0",Dine-in,good value.
+FB-00033,ORD-00071,4.0,Dine-in,warm service.
+FB-00034,ORD-00072,5.0,Dine-in,"beautiful plating, MASSHIRO set."
+FB-00035,ORD-00074,2.0,Dine-in,"noisy table, slow kitchen."
+FB-00036,ORD-00075,4.0,Dine-in,white peach parfait.
+FB-00037,ORD-00079,5.0,Dine-in,"clean presentation, seasonal menu."
+FB-00038,ORD-00085,5.0,Delivery,"beautiful plating, tea pairing."
+FB-00039,ORD-00087,5.0,Dine-in,"refined, clean presentation."
+FB-00040,ORD-00088,5.0,Dine-in,"friendly staff, great hojicha latte."
+FB-00041,ORD-00089,5.0,Dine-in,"soft light, gentle music."
+FB-00042,ORD-00091,3.0,Dine-in,good value.
+FB-00043,ORD-00093,5.0,Delivery,"lovely garden vibe, great hojicha latte."
+FB-00044,ORD-00094,5.0,Dine-in,"great hojicha latte, fresh sashimi."
+FB-00045,ORD-00095,5.0,Dine-in,"beautiful plating, gentle music."
+FB-00046,ORD-00096,2.0,Dine-in,"slow kitchen, parking hard."
+FB-00047,ORD-00099,3.0,Dine-in,too crowded.
+FB-00048,ORD-00101,1.0,Dine-in,dish arrived cold.
+FB-00049,ORD-00103,4.0,Dine-in,warm service.
+FB-00050,ORD-00105,4.0,Dine-in,fresh sashimi.
+FB-00051,ORD-00106,2.0,Dine-in,"late delivery, pricey for portion."
+FB-00052,ORD-00108,5.0,Dine-in,"seasonal course, MASSHIRO set."
+FB-00053,ORD-00114,3.0,Dine-in,long wait.
+FB-00054,ORD-00120,5.0,Dine-in,"warm service, fresh sashimi."
+FB-00055,ORD-00121,4.0,Dine-in,clean presentation.
+FB-00056,ORD-00125,5.0,Dine-in,"white peach parfait, clean presentation."
+FB-00057,ORD-00128,5.0,Dine-in,"tea pairing, terrace."
+FB-00058,ORD-00131,5.0,Dine-in,"calm atmosphere, great hojicha latte."
+FB-00059,ORD-00136,5.0,Dine-in,"muscat jelly, fresh sashimi."
+FB-00060,ORD-00138,4.0,Dine-in,gentle music.
+FB-00061,ORD-00139,5.0,Dine-in,"warm service, beautiful plating."
+FB-00062,ORD-00140,2.0,Dine-in,small portion.
+FB-00063,ORD-00142,5.0,Dine-in,"great hojicha latte, seasonal menu."
+FB-00064,ORD-00144,4.0,Dine-in,nice location.
+FB-00065,ORD-00147,2.0,Dine-in,"dish arrived cold, small portion."
+FB-00066,ORD-00148,5.0,Dine-in,"refined, white peach parfait."
+FB-00067,ORD-00150,5.0,Delivery,"fresh sashimi, quiet room."
+FB-00068,ORD-00151,2.0,Delivery,"late delivery, cold rice."
+FB-00069,ORD-00152,4.0,Dine-in,gentle music.
+FB-00070,ORD-00155,5.0,Dine-in,"quiet room, soft light."
+FB-00071,ORD-00159,5.0,Dine-in,"gentle music, great hojicha latte."
+FB-00072,ORD-00160,5.0,Delivery,"tea pairing, terrace."
+FB-00073,ORD-00162,5.0,Dine-in,"MASSHIRO set, tea pairing."
+FB-00074,ORD-00165,4.0,Delivery,terrace.
+FB-00075,ORD-00166,4.0,Dine-in,weekend dinner.
+FB-00076,ORD-00167,5.0,Dine-in,"muscat jelly, seasonal menu."
+FB-00077,ORD-00168,5.0,Dine-in,"serene, refined."
+FB-00078,ORD-00170,5.0,Dine-in,"warm service, great hojicha latte."
+FB-00079,ORD-00174,5.0,Dine-in,"beautiful plating, great hojicha latte."
+FB-00080,ORD-00175,4.0,Dine-in,great hojicha latte.
+FB-00081,ORD-00181,4.0,Dine-in,MASSHIRO set.
+FB-00082,ORD-00183,3.0,Dine-in,long wait.
+FB-00083,ORD-00185,5.0,Dine-in,"MASSHIRO set, serene."
+FB-00084,ORD-00187,3.0,Dine-in,good value.
+FB-00085,ORD-00188,1.0,Dine-in,"limited parking, pricey for portion."
+FB-00086,ORD-00189,5.0,Dine-in,"great hojicha latte, calm atmosphere."
+FB-00087,ORD-00190,5.0,Dine-in,"terrace, fresh sashimi."
+FB-00088,ORD-00192,4.0,Dine-in,MASSHIRO set.
+FB-00089,ORD-00193,3.0,Dine-in,decent portion.
+FB-00090,ORD-00195,5.0,Dine-in,"warm service, serene."
+FB-00091,ORD-00196,4.0,Dine-in,terrace.
+FB-00092,ORD-00197,4.0,Delivery,convenient.
+FB-00093,ORD-00198,5.0,Dine-in,"seasonal course, serene."
+FB-00094,ORD-00199,5.0,Delivery,"refined, seasonal menu."
+FB-00095,ORD-00201,3.0,Dine-in,long wait.
+FB-00096,ORD-00204,5.0,Delivery,"seasonal course, friendly staff."
+FB-00097,ORD-00206,5.0,Dine-in,"white peach parfait, seasonal course."
+FB-00098,ORD-00208,4.0,Dine-in,decent portion.
+FB-00099,ORD-00211,5.0,Dine-in,"beautiful plating, clean presentation."
+FB-00100,ORD-00212,5.0,Dine-in,"fresh sashimi, gentle music."
+FB-00101,ORD-00213,3.0,Dine-in,long wait.
+FB-00102,ORD-00214,5.0,Dine-in,"serene, soft light."
+FB-00103,ORD-00216,5.0,Delivery,"tea pairing, terrace."
+FB-00104,ORD-00217,5.0,Dine-in,"fresh sashimi, friendly staff."
+FB-00105,ORD-00218,4.0,Dine-in,tea pairing.
+FB-00106,ORD-00220,3.0,Dine-in,family lunch.
+FB-00107,ORD-00223,4.0,Dine-in,seasonal menu.
+FB-00108,ORD-00225,"4,0",Dine-in,terrace.
+FB-00109,ORD-00228,4.0,Dine-in,soft light.
+FB-00110,ORD-00230,4.0,Dine-in,lovely garden vibe.
+FB-00111,ORD-00232,1.0,Dine-in,noisy table.
+FB-00112,ORD-00235,4.0,Dine-in,fresh sashimi.
+FB-00113,ORD-00236,5.0,Dine-in,"friendly staff, fresh sashimi."
+FB-00114,ORD-00237,4.0,Dine-in,seasonal course.
+FB-00115,ORD-00240,5.0,Dine-in,"lovely garden vibe, friendly staff."
+FB-00116,ORD-00241,2.0,Dine-in,"noisy table, pricey for portion."
+FB-00117,ORD-00242,2.0,Dine-in,"slow kitchen, small portion."
+FB-00118,ORD-00243,3.0,Dine-in,near station.
+FB-00119,ORD-00245,4.0,Dine-in,decent portion.
+FB-00120,ORD-00246,4.0,Dine-in,fresh sashimi.
+FB-00121,ORD-00247,1.0,Dine-in,dish arrived cold.
+FB-00122,ORD-00249,5.0,Dine-in,"soft light, white peach parfait."
+FB-00123,ORD-00250,4.0,Dine-in,quiet room.
+FB-00124,ORD-00251,3.0,Dine-in,good value.
+FB-00125,ORD-00253,5.0,Dine-in,"fresh sashimi, calm atmosphere."
+FB-00126,ORD-00257,5.0,Dine-in,"refined, seasonal menu."
+FB-00127,ORD-00258,5.0,Dine-in,"fresh sashimi, quiet room."
+FB-00128,ORD-00259,"3,0",Dine-in,near station.
+FB-00129,ORD-00261,5.0,Dine-in,"lovely garden vibe, soft light."
+FB-00130,ORD-00262,5.0,Dine-in,"serene, tea pairing."
+FB-00131,ORD-00264,1.0,Dine-in,"dish arrived cold, cold rice."
+FB-00132,ORD-00266,5.0,Dine-in,"lovely garden vibe, seasonal menu."
+FB-00133,ORD-00269,4.0,Dine-in,
+FB-00134,ORD-00271,4.0,Dine-in,nice location.
+FB-00135,ORD-00272,4.0,Dine-in,tea pairing.
+FB-00136,ORD-00273,4.0,Dine-in,MASSHIRO set.
+FB-00137,ORD-00275,4.0,Dine-in,calm atmosphere.
+FB-00138,ORD-00277,4.0,Dine-in,white peach parfait.
+FB-00139,ORD-00278,4.0,Dine-in,family lunch.
+FB-00140,ORD-00279,4.0,Delivery,convenient.
+FB-00141,ORD-00283,2.0,Dine-in,noisy table.
+FB-00142,ORD-00286,5.0,Dine-in,"calm atmosphere, soft light."
+FB-00143,ORD-00287,4.0,Dine-in,soft light.
+FB-00144,ORD-00291,5.0,Dine-in,"warm service, great hojicha latte."
+FB-00145,ORD-00295,5.0,Delivery,"MASSHIRO set, seasonal menu."
+FB-00146,ORD-00297,5.0,Dine-in,"warm service, tea pairing."
+FB-00147,ORD-00301,1.0,Dine-in,long wait.
+FB-00148,ORD-00304,4.0,Dine-in,quiet room.
+FB-00149,ORD-00306,5.0,Dine-in,"MASSHIRO set, clean presentation."
+FB-00150,ORD-00307,5.0,Delivery,"seasonal menu, seasonal course."
+FB-00151,ORD-00308,3.0,Dine-in,weekend dinner.
+FB-00152,ORD-00309,4.0,Dine-in,gentle music.
+FB-00153,ORD-00310,4.0,Dine-in,warm service.
+FB-00154,ORD-00311,5.0,Dine-in,"MASSHIRO set, soft light."
+FB-00155,ORD-00314,5.0,Dine-in,"tea pairing, muscat jelly."
+FB-00156,ORD-00315,5.0,Dine-in,"white peach parfait, refined."
+FB-00157,ORD-00325,2.0,Delivery,order mixup.
+FB-00158,ORD-00326,5.0,Dine-in,"warm service, seasonal menu."
+FB-00159,ORD-00327,2.0,Delivery,"parking hard, small portion."
+FB-00160,ORD-00331,4.0,Dine-in,seasonal course.
+FB-00161,ORD-00332,5.0,Dine-in,"quiet room, clean presentation."
+FB-00162,ORD-00334,"4,0",Dine-in,terrace.
+FB-00163,ORD-00335,3.0,Dine-in,slow kitchen.
+FB-00164,ORD-00339,3.0,Dine-in,too crowded.
+FB-00165,ORD-00341,4.0,Dine-in,great hojicha latte.
+FB-00166,ORD-00342,2.0,Dine-in,"order mixup, long wait."
+FB-00167,ORD-00344,4.0,Dine-in,convenient.
+FB-00168,ORD-00347,1.0,Dine-in,"too crowded, limited parking."
+FB-00169,ORD-00349,5.0,Dine-in,"beautiful plating, refined."
+FB-00170,ORD-00352,5.0,Dine-in,"MASSHIRO set, friendly staff."
+FB-00171,ORD-00353,5.0,Dine-in,"tea pairing, white peach parfait."
+FB-00172,ORD-00354,4.0,Dine-in,near station.
+FB-00173,ORD-00355,2.0,Dine-in,"staff looked rushed, limited parking."
+FB-00174,ORD-00357,5.0,Dine-in,"fresh sashimi, MASSHIRO set."
+FB-00175,ORD-00358,4.0,Dine-in,calm atmosphere.
+FB-00176,ORD-00364,5.0,Dine-in,"beautiful plating, calm atmosphere."
+FB-00177,ORD-00365,5.0,Dine-in,"calm atmosphere, muscat jelly."
+FB-00178,ORD-00367,4.0,Dine-in,family lunch.
+FB-00179,ORD-00368,5.0,Delivery,"gentle music, seasonal menu."
+FB-00180,ORD-00370,4.0,Delivery,seasonal menu.
+FB-00181,ORD-00372,4.0,Delivery,near station.
+FB-00182,ORD-00373,4.0,Dine-in,quiet room.
+FB-00183,ORD-00374,4.0,Delivery,seasonal menu.
+FB-00184,ORD-00378,"3,0",Dine-in,good value.
+FB-00185,ORD-00379,5.0,Delivery,"calm atmosphere, fresh sashimi."
+FB-00186,ORD-00380,4.0,Delivery,good value.
+FB-00187,ORD-00384,4.0,Dine-in,serene.
+FB-00188,ORD-00385,5.0,Dine-in,"seasonal course, seasonal menu."
+FB-00189,ORD-00387,3.0,Dine-in,nice location.
+FB-00190,ORD-00388,4.0,Dine-in,seasonal menu.
+FB-00191,ORD-00392,5.0,Dine-in,"friendly staff, calm atmosphere."
+FB-00192,ORD-00396,4.0,Dine-in,seasonal menu.
+FB-00193,ORD-00398,1.0,Dine-in,late delivery.
+FB-00194,ORD-00399,5.0,Dine-in,"white peach parfait, muscat jelly."
+FB-00195,ORD-00401,3.0,Dine-in,slow kitchen.
+FB-00196,ORD-00402,5.0,Dine-in,"muscat jelly, friendly staff."
+FB-00197,ORD-00404,5.0,Dine-in,"beautiful plating, fresh sashimi."
+FB-00198,ORD-00405,4.0,Dine-in,gentle music.
+FB-00199,ORD-00407,2.0,Dine-in,slow kitchen.
+FB-00200,ORD-00409,3.0,Dine-in,good value.
+FB-00201,ORD-00411,5.0,Dine-in,"lovely garden vibe, gentle music."
+FB-00202,ORD-00414,3.0,Delivery,near station.
+FB-00203,ORD-00415,4.0,Dine-in,seasonal course.
+FB-00204,ORD-00417,5.0,Dine-in,"beautiful plating, quiet room."
+FB-00205,ORD-00418,5.0,Dine-in,"calm atmosphere, tea pairing."
+FB-00206,ORD-00420,4.0,Delivery,family lunch.
+FB-00207,ORD-00421,"5,0",Dine-in,"friendly staff, gentle music."
+FB-00208,ORD-00424,5.0,Delivery,"white peach parfait, seasonal course."
+FB-00209,ORD-00426,3.0,Dine-in,convenient.
+FB-00210,ORD-00427,4.0,Dine-in,convenient.
+FB-00211,ORD-00428,4.0,Dine-in,white peach parfait.
+FB-00212,ORD-00429,5.0,Dine-in,"soft light, clean presentation."
+FB-00213,ORD-00431,4.0,Dine-in,fresh sashimi.
+FB-00214,ORD-00436,5.0,Dine-in,"calm atmosphere, white peach parfait."
+FB-00215,ORD-00437,3.0,Dine-in,
+FB-00216,ORD-00440,3.0,Dine-in,decent portion.
+FB-00217,ORD-00443,4.0,Dine-in,terrace.
+FB-00218,ORD-00445,2.0,Delivery,noisy table.
+FB-00219,ORD-00446,4.0,Dine-in,terrace.
+FB-00220,ORD-00447,5.0,Dine-in,"seasonal menu, fresh sashimi."
+FB-00221,ORD-00448,5.0,Dine-in,"quiet room, calm atmosphere."
+FB-00222,ORD-00449,2.0,Dine-in,noisy table.
+FB-00223,ORD-00451,4.0,Dine-in,lovely garden vibe.
+FB-00224,ORD-00452,5.0,Delivery,"white peach parfait, calm atmosphere."
+FB-00225,ORD-00453,5.0,Delivery,"soft light, refined."
+FB-00226,ORD-00456,5.0,Dine-in,"refined, seasonal course."
+FB-00227,ORD-00458,5.0,Dine-in,
+FB-00228,ORD-00459,5.0,Dine-in,"seasonal menu, soft light."
+FB-00229,ORD-00463,5.0,Dine-in,"tea pairing, gentle music."
+FB-00230,ORD-00464,5.0,Dine-in,"muscat jelly, great hojicha latte."
+FB-00231,ORD-00465,4.0,Dine-in,gentle music.
+FB-00232,ORD-00470,4.0,Dine-in,nice location.
+FB-00233,ORD-00471,5.0,Dine-in,"calm atmosphere, warm service."
+FB-00234,ORD-00472,2.0,Dine-in,limited parking.
+FB-00235,ORD-00474,5.0,Dine-in,"quiet room, great hojicha latte."
+FB-00236,ORD-00475,4.0,Dine-in,beautiful plating.
+FB-00237,ORD-00476,5.0,Dine-in,"tea pairing, seasonal menu."
+FB-00238,ORD-00478,5.0,Dine-in,"serene, muscat jelly."
+FB-00239,ORD-00479,4.0,Dine-in,weekend dinner.
+FB-00240,ORD-00480,5.0,Dine-in,"warm service, friendly staff."
+FB-00241,ORD-00481,5.0,Dine-in,"terrace, great hojicha latte."
+FB-00242,ORD-00483,4.0,Delivery,warm service.
+FB-00243,ORD-00485,"4,0",Dine-in,good value.
+FB-00244,ORD-00486,5.0,Dine-in,"beautiful plating, white peach parfait."
+FB-00245,ORD-00488,5.0,Dine-in,"terrace, soft light."
+FB-00246,ORD-00489,5.0,Dine-in,"calm atmosphere, quiet room."
+FB-00247,ORD-00491,4.0,Dine-in,friendly staff.
+FB-00248,ORD-00496,2.0,Dine-in,staff looked rushed.
+FB-00249,ORD-00499,5.0,Dine-in,"muscat jelly, lovely garden vibe."
+FB-00250,ORD-00503,5.0,Dine-in,"lovely garden vibe, clean presentation."
+FB-00251,ORD-00505,5.0,Dine-in,"muscat jelly, lovely garden vibe."
+FB-00252,ORD-00507,4.0,Dine-in,weekend dinner.
+FB-00253,ORD-00508,4.0,Dine-in,weekend dinner.
+FB-00254,ORD-00511,5.0,Dine-in,"MASSHIRO set, seasonal menu."
+FB-00255,ORD-00513,4.0,Dine-in,clean presentation.
+FB-00256,ORD-00515,4.0,Dine-in,refined.
+FB-00257,ORD-00517,5.0,Dine-in,"gentle music, warm service."
+FB-00258,ORD-00520,5.0,Dine-in,"muscat jelly, seasonal menu."
+FB-00259,ORD-00522,4.0,Delivery,gentle music.
+FB-00260,ORD-00523,2.0,Dine-in,"slow kitchen, parking hard."
+FB-00261,ORD-00525,4.0,Delivery,clean presentation.
+FB-00262,ORD-00527,5.0,Delivery,"refined, seasonal menu."
+FB-00263,ORD-00528,3.0,Dine-in,family lunch.
+FB-00264,ORD-00531,2.0,Dine-in,order mixup.
+FB-00265,ORD-00535,"3,0",Dine-in,takeaway box neat.
+FB-00266,ORD-00536,5.0,Delivery,"great hojicha latte, clean presentation."
+FB-00267,ORD-00538,5.0,Dine-in,"refined, friendly staff."
+FB-00268,ORD-00539,5.0,Dine-in,"lovely garden vibe, muscat jelly."
+FB-00269,ORD-00544,3.0,Delivery,slow kitchen.
+FB-00270,ORD-00545,"4,0",Dine-in,family lunch.
+FB-00271,ORD-00547,5.0,Dine-in,"seasonal course, terrace."
+FB-00272,ORD-00549,3.0,Dine-in,long wait.
+FB-00273,ORD-00553,5.0,Dine-in,"muscat jelly, seasonal menu."
+FB-00274,ORD-00554,1.0,Dine-in,small portion.
+FB-00275,ORD-00557,4.0,Dine-in,seasonal menu.
+FB-00276,ORD-00558,5.0,Dine-in,"great hojicha latte, beautiful plating."
+FB-00277,ORD-00559,4.0,Dine-in,soft light.
+FB-00278,ORD-00562,5.0,Dine-in,"friendly staff, fresh sashimi."
+FB-00279,ORD-00564,2.0,Dine-in,"small portion, too crowded."
+FB-00280,ORD-00565,5.0,Dine-in,"warm service, gentle music."
+FB-00281,ORD-00567,5.0,Dine-in,"tea pairing, friendly staff."
+FB-00282,ORD-00568,3.0,Dine-in,too crowded.
+FB-00283,ORD-00571,4.0,Dine-in,white peach parfait.
+FB-00284,ORD-00574,4.0,Dine-in,beautiful plating.
+FB-00285,ORD-00575,2.0,Dine-in,staff looked rushed.
+FB-00286,ORD-00576,5.0,Dine-in,"soft light, beautiful plating."
+FB-00287,ORD-00578,2.0,Dine-in,late delivery.
+FB-00288,ORD-00579,2.0,Dine-in,pricey for portion.
+FB-00289,ORD-00580,4.0,Dine-in,takeaway box neat.
+FB-00290,ORD-00583,5.0,Delivery,"clean presentation, white peach parfait."
+FB-00291,ORD-00584,4.0,Dine-in,near station.
+FB-00292,ORD-00586,3.0,Dine-in,convenient.
+FB-00293,ORD-00588,5.0,Dine-in,"friendly staff, muscat jelly."
+FB-00294,ORD-00589,5.0,Dine-in,"serene, friendly staff."
+FB-00295,ORD-00592,2.0,Dine-in,dish arrived cold.
+FB-00296,ORD-00594,5.0,Delivery,"friendly staff, serene."
+FB-00297,ORD-00595,3.0,Dine-in,slow kitchen.
+FB-00298,ORD-00597,4.0,Dine-in,family lunch.
+FB-00299,ORD-00598,4.0,Dine-in,near station.
+FB-00300,ORD-00603,5.0,Dine-in,"seasonal menu, terrace."
+FB-00301,ORD-00604,1.0,Dine-in,too crowded.
+FB-00302,ORD-00605,5.0,Dine-in,"seasonal course, muscat jelly."
+FB-00303,ORD-00608,4.0,Dine-in,gentle music.
+FB-00304,ORD-00612,5.0,Dine-in,"beautiful plating, quiet room."
+FB-00305,ORD-00613,2.0,Delivery,"dish arrived cold, staff looked rushed."
+FB-00306,ORD-00614,4.0,Dine-in,family lunch.
+FB-00307,ORD-00615,4.0,Dine-in,calm atmosphere.
+FB-00308,ORD-00616,5.0,Dine-in,"gentle music, soft light."
+FB-00309,ORD-00618,5.0,Delivery,"warm service, clean presentation."
+FB-00310,ORD-00621,4.0,Dine-in,quiet room.
+FB-00311,ORD-00622,5.0,Dine-in,"refined, white peach parfait."
+FB-00312,ORD-00623,3.0,Dine-in,convenient.
+FB-00313,ORD-00625,5.0,Dine-in,"gentle music, MASSHIRO set."
+FB-00314,ORD-00627,5.0,Dine-in,"soft light, great hojicha latte."
+FB-00315,ORD-00629,5.0,Dine-in,"tea pairing, white peach parfait."
+FB-00316,ORD-00635,4.0,Dine-in,convenient.
+FB-00317,ORD-00637,4.0,Delivery,decent portion.
+FB-00318,ORD-00641,4.0,Dine-in,terrace.
+FB-00319,ORD-00642,5.0,Dine-in,"seasonal course, clean presentation."
+FB-00320,ORD-00644,4.0,Delivery,white peach parfait.
+FB-00321,ORD-00645,3.0,Dine-in,decent portion.
+FB-00322,ORD-00646,3.0,Dine-in,small portion.
+FB-00323,ORD-00647,4.0,Delivery,warm service.
+FB-00324,ORD-00648,4.0,Delivery,great hojicha latte.
+FB-00325,ORD-00649,"4,0",Dine-in,calm atmosphere.
+FB-00326,ORD-00650,3.0,Dine-in,nice location.
+FB-00327,ORD-00652,3.0,Dine-in,convenient.
+FB-00328,ORD-00654,5.0,Delivery,"calm atmosphere, gentle music."
+FB-00329,ORD-00656,5.0,Delivery,"warm service, gentle music."
+FB-00330,ORD-00659,3.0,Dine-in,near station.
+FB-00331,ORD-00660,5.0,Dine-in,"lovely garden vibe, MASSHIRO set."
+FB-00332,ORD-00661,4.0,Delivery,lovely garden vibe.
+FB-00333,ORD-00664,5.0,Dine-in,"terrace, lovely garden vibe."
+FB-00334,ORD-00670,2.0,Dine-in,late delivery.
+FB-00335,ORD-00671,5.0,Dine-in,"refined, beautiful plating."
+FB-00336,ORD-00673,4.0,Dine-in,terrace.
+FB-00337,ORD-00674,5.0,Dine-in,"terrace, serene."
+FB-00338,ORD-00678,5.0,Dine-in,"terrace, tea pairing."
+FB-00339,ORD-00679,5.0,Dine-in,"white peach parfait, refined."
+FB-00340,ORD-00680,5.0,Dine-in,"clean presentation, calm atmosphere."
+FB-00341,ORD-00686,3.0,Dine-in,near station.
+FB-00342,ORD-00687,5.0,Dine-in,"quiet room, soft light."
+FB-00343,ORD-00692,4.0,Dine-in,good value.
+FB-00344,ORD-00693,5.0,Delivery,"white peach parfait, refined."
+FB-00345,ORD-00697,3.0,Dine-in,takeaway box neat.
+FB-00346,ORD-00698,5.0,Dine-in,"MASSHIRO set, great hojicha latte."
+FB-00347,ORD-00700,5.0,Dine-in,"lovely garden vibe, seasonal course."
+FB-00348,ORD-00702,1.0,Dine-in,cold rice.
+FB-00349,ORD-00703,5.0,Dine-in,"warm service, quiet room."
+FB-00350,ORD-00704,5.0,Dine-in,"soft light, lovely garden vibe."
+FB-00351,ORD-00705,5.0,Dine-in,"serene, soft light."
+FB-00352,ORD-00706,5.0,Dine-in,"MASSHIRO set, beautiful plating."
+FB-00353,ORD-00707,4.0,Dine-in,takeaway box neat.
+FB-00354,ORD-00708,5.0,Dine-in,"great hojicha latte, soft light."
+FB-00355,ORD-00709,4.0,Dine-in,seasonal course.
+FB-00356,ORD-00710,4.0,Delivery,quiet room.
+FB-00357,ORD-00712,5.0,Dine-in,"calm atmosphere, quiet room."
+FB-00358,ORD-00713,5.0,Dine-in,"quiet room, great hojicha latte."
+FB-00359,ORD-00715,3.0,Dine-in,convenient.
+FB-00360,ORD-00716,5.0,Dine-in,"friendly staff, beautiful plating."
+FB-00361,ORD-00718,4.0,Dine-in,MASSHIRO set.
+FB-00362,ORD-00723,4.0,Dine-in,gentle music.
+FB-00363,ORD-00724,5.0,Dine-in,"terrace, MASSHIRO set."
+FB-00364,ORD-00726,5.0,Dine-in,"soft light, tea pairing."
+FB-00365,ORD-00728,3.0,Dine-in,long wait.
+FB-00366,ORD-00731,5.0,Dine-in,"refined, warm service."
+FB-00367,ORD-00734,5.0,Dine-in,"gentle music, great hojicha latte."
+FB-00368,ORD-00735,5.0,Dine-in,"MASSHIRO set, beautiful plating."
+FB-00369,ORD-00736,4.0,Dine-in,seasonal course.
+FB-00370,ORD-00737,5.0,Delivery,"great hojicha latte, gentle music."
+FB-00371,ORD-00738,2.0,Dine-in,"small portion, too crowded."
+FB-00372,ORD-00739,5.0,Delivery,"tea pairing, refined."
+FB-00373,ORD-00740,"4,0",Dine-in,convenient.
+FB-00374,ORD-00743,5.0,Dine-in,"calm atmosphere, great hojicha latte."
+FB-00375,ORD-00745,2.0,Dine-in,"limited parking, small portion."
+FB-00376,ORD-00748,3.0,Dine-in,weekend dinner.
+FB-00377,ORD-00749,2.0,Dine-in,late delivery.
+FB-00378,ORD-00752,4.0,Dine-in,near station.
+FB-00379,ORD-00755,4.0,Dine-in,terrace.
+FB-00380,ORD-00756,3.0,Dine-in,small portion.
+FB-00381,ORD-00758,5.0,Dine-in,"seasonal menu, terrace."
+FB-00382,ORD-00761,5.0,Dine-in,"MASSHIRO set, soft light."
+FB-00383,ORD-00762,5.0,Dine-in,"lovely garden vibe, tea pairing."
+FB-00384,ORD-00765,3.0,Delivery,weekend dinner.
+FB-00385,ORD-00766,5.0,Dine-in,"soft light, muscat jelly."
+FB-00386,ORD-00767,5.0,Dine-in,"seasonal menu, gentle music."
+FB-00387,ORD-00768,5.0,Dine-in,"gentle music, serene."
+FB-00388,ORD-00770,4.0,Dine-in,near station.
+FB-00389,ORD-00771,5.0,Dine-in,"friendly staff, terrace."
+FB-00390,ORD-00775,1.0,Dine-in,order mixup.
+FB-00391,ORD-00776,5.0,Dine-in,"terrace, warm service."
+FB-00392,ORD-00777,4.0,Dine-in,beautiful plating.
+FB-00393,ORD-00780,5.0,Dine-in,"seasonal menu, refined."
+FB-00394,ORD-00781,4.0,Delivery,takeaway box neat.
+FB-00395,ORD-00783,5.0,Dine-in,"MASSHIRO set, seasonal course."
+FB-00396,ORD-00784,2.0,Dine-in,limited parking.
+FB-00397,ORD-00786,5.0,Dine-in,"friendly staff, fresh sashimi."
+FB-00398,ORD-00788,5.0,Dine-in,"clean presentation, quiet room."
+FB-00399,ORD-00790,3.0,Dine-in,long wait.
+FB-00400,ORD-00792,5.0,Dine-in,"white peach parfait, seasonal menu."
+FB-00401,ORD-00794,4.0,Dine-in,calm atmosphere.
+FB-00402,ORD-00796,4.0,Dine-in,decent portion.
+FB-00403,ORD-00797,5.0,Dine-in,"muscat jelly, calm atmosphere."
+FB-00404,ORD-00798,4.0,Dine-in,white peach parfait.
+FB-00405,ORD-00800,4.0,Dine-in,fresh sashimi.
+FB-00406,ORD-00802,4.0,Dine-in,fresh sashimi.
+FB-00407,ORD-00804,5.0,Dine-in,"tea pairing, clean presentation."
+FB-00408,ORD-00807,4.0,Dine-in,refined.
+FB-00409,ORD-00810,4.0,Dine-in,muscat jelly.
+FB-00410,ORD-00811,4.0,Delivery,MASSHIRO set.
+FB-00411,ORD-00815,4.0,Dine-in,takeaway box neat.
+FB-00412,ORD-00816,5.0,Dine-in,"soft light, fresh sashimi."
+FB-00413,ORD-00818,5.0,Delivery,"warm service, tea pairing."
+FB-00414,ORD-00820,5.0,Dine-in,"terrace, friendly staff."
+FB-00415,ORD-00823,3.0,Dine-in,convenient.
+FB-00416,ORD-00824,5.0,Dine-in,"warm service, MASSHIRO set."
+FB-00417,ORD-00827,3.0,Dine-in,good value.
+FB-00418,ORD-00829,5.0,Dine-in,"calm atmosphere, gentle music."
+FB-00419,ORD-00832,5.0,Dine-in,"lovely garden vibe, MASSHIRO set."
+FB-00420,ORD-00833,5.0,Dine-in,"quiet room, calm atmosphere."
+FB-00421,ORD-00839,5.0,Dine-in,"refined, seasonal menu."
+FB-00422,ORD-00840,3.0,Delivery,family lunch.
+FB-00423,ORD-00841,4.0,Dine-in,clean presentation.
+FB-00424,ORD-00842,2.0,Dine-in,"limited parking, long wait."
+FB-00425,ORD-00843,5.0,Dine-in,"soft light, tea pairing."
+FB-00426,ORD-00844,5.0,Dine-in,"gentle music, quiet room."
+FB-00427,ORD-00847,4.0,Dine-in,nice location.
+FB-00428,ORD-00850,4.0,Dine-in,nice location.
+FB-00429,ORD-00851,3.0,Dine-in,small portion.
+FB-00430,ORD-00854,4.0,Dine-in,friendly staff.
+FB-00431,ORD-00855,5.0,Dine-in,"serene, fresh sashimi."
+FB-00432,ORD-00856,3.0,Dine-in,nice location.
+FB-00433,ORD-00860,5.0,Dine-in,"terrace, fresh sashimi."
+FB-00434,ORD-00866,5.0,Dine-in,"tea pairing, white peach parfait."
+FB-00435,ORD-00867,4.0,Dine-in,great hojicha latte.
+FB-00436,ORD-00868,3.0,Dine-in,convenient.
+FB-00437,ORD-00870,3.0,Dine-in,nice location.
+FB-00438,ORD-00871,3.0,Dine-in,convenient.
+FB-00439,ORD-00874,5.0,Delivery,"tea pairing, serene."
+FB-00440,ORD-00875,5.0,Dine-in,"refined, white peach parfait."
+FB-00441,ORD-00876,5.0,Dine-in,"tea pairing, great hojicha latte."
+FB-00442,ORD-00877,4.0,Dine-in,warm service.
+FB-00443,ORD-00879,4.0,Dine-in,lovely garden vibe.
+FB-00444,ORD-00881,5.0,Dine-in,"MASSHIRO set, muscat jelly."
+FB-00445,ORD-00882,5.0,Dine-in,"gentle music, fresh sashimi."
+FB-00446,ORD-00885,5.0,Delivery,"muscat jelly, lovely garden vibe."
+FB-00447,ORD-00886,4.0,Dine-in,refined.
+FB-00448,ORD-00887,4.0,Delivery,nice location.
+FB-00449,ORD-00888,1.0,Dine-in,"noisy table, slow kitchen."
+FB-00450,ORD-00890,5.0,Dine-in,"warm service, friendly staff."
+FB-00451,ORD-00891,2.0,Delivery,too crowded.
+FB-00452,ORD-00894,5.0,Dine-in,"warm service, refined."
+FB-00453,ORD-00895,4.0,Delivery,gentle music.
+FB-00454,ORD-00899,4.0,Dine-in,friendly staff.
+FB-00455,ORD-00900,1.0,Dine-in,long wait.
+FB-00456,ORD-00902,4.0,Dine-in,takeaway box neat.
+FB-00457,ORD-00903,5.0,Dine-in,"calm atmosphere, seasonal menu."
+FB-00458,ORD-00904,2.0,Delivery,"too crowded, noisy table."
+FB-00459,ORD-00905,3.0,Dine-in,takeaway box neat.
+FB-00460,ORD-00906,4.0,Dine-in,gentle music.
+FB-00461,ORD-00907,5.0,Dine-in,"friendly staff, calm atmosphere."
+FB-00462,ORD-00910,5.0,Dine-in,"lovely garden vibe, beautiful plating."
+FB-00463,ORD-00913,5.0,Dine-in,"seasonal course, fresh sashimi."
+FB-00464,ORD-00916,4.0,Dine-in,refined.
+FB-00465,ORD-00918,5.0,Delivery,"seasonal course, serene."
+FB-00466,ORD-00923,4.0,Dine-in,MASSHIRO set.
+FB-00467,ORD-00926,4.0,Delivery,convenient.
+FB-00468,ORD-00929,1.0,Delivery,"small portion, late delivery."
+FB-00469,ORD-00931,5.0,Dine-in,"gentle music, great hojicha latte."
+FB-00470,ORD-00933,3.0,Dine-in,near station.
+FB-00471,ORD-00936,5.0,Dine-in,"clean presentation, calm atmosphere."
+FB-00472,ORD-00938,4.0,Dine-in,lovely garden vibe.
+FB-00473,ORD-00940,1.0,Dine-in,"cold rice, order mixup."
+FB-00474,ORD-00941,4.0,Dine-in,warm service.
+FB-00475,ORD-00943,4.0,Dine-in,good value.
+FB-00476,ORD-00944,4.0,Dine-in,calm atmosphere.
+FB-00477,ORD-00946,4.0,Dine-in,white peach parfait.
+FB-00478,ORD-00951,4.0,Dine-in,seasonal menu.
+FB-00479,ORD-00953,4.0,Dine-in,decent portion.
+FB-00480,ORD-00955,4.0,Dine-in,quiet room.
+FB-00481,ORD-00956,4.0,Dine-in,MASSHIRO set.
+FB-00482,ORD-00957,5.0,Dine-in,"serene, beautiful plating."
+FB-00483,ORD-00959,5.0,Dine-in,"soft light, beautiful plating."
+FB-00484,ORD-00961,4.0,Dine-in,calm atmosphere.
+FB-00485,ORD-00964,4.0,Delivery,serene.
+FB-00486,ORD-00965,2.0,Dine-in,"late delivery, too crowded."
+FB-00487,ORD-00966,5.0,Dine-in,"warm service, calm atmosphere."
+FB-00488,ORD-00967,5.0,Dine-in,"warm service, serene."
+FB-00489,ORD-00968,4.0,Dine-in,clean presentation.
+FB-00490,ORD-00971,5.0,Dine-in,"soft light, warm service."
+FB-00491,ORD-00974,4.0,Dine-in,muscat jelly.
+FB-00492,ORD-00978,4.0,Dine-in,calm atmosphere.
+FB-00493,ORD-00980,3.0,Dine-in,family lunch.
+FB-00494,ORD-00981,2.0,Dine-in,slow kitchen.
+FB-00495,ORD-00982,3.0,Dine-in,convenient.
+FB-00496,ORD-00985,4.0,Dine-in,fresh sashimi.
+FB-00497,ORD-00986,5.0,Dine-in,"quiet room, friendly staff."
+FB-00498,ORD-00987,3.0,Dine-in,nice location.
+FB-00499,ORD-00990,3.0,Dine-in,too crowded.
+FB-00500,ORD-00991,5.0,Dine-in,"white peach parfait, beautiful plating."
+FB-00501,ORD-00992,5.0,Dine-in,"friendly staff, gentle music."
+FB-00502,ORD-00993,4.0,Dine-in,calm atmosphere.
+FB-00503,ORD-00994,5.0,Dine-in,"soft light, seasonal menu."
+FB-00504,ORD-00995,3.0,Dine-in,family lunch.
+FB-00505,ORD-00996,5.0,Dine-in,"soft light, refined."
+FB-00506,ORD-00998,4.0,Dine-in,near station.
+FB-00507,ORD-00999,1.0,Dine-in,"long wait, dish arrived cold."
+FB-00508,ORD-01001,5.0,Dine-in,"white peach parfait, warm service."
+FB-00509,ORD-01004,5.0,Dine-in,"seasonal menu, lovely garden vibe."
+FB-00510,ORD-01008,4.0,Dine-in,great hojicha latte.
+FB-00511,ORD-01009,1.0,Dine-in,long wait.
+FB-00512,ORD-01010,5.0,Dine-in,"tea pairing, fresh sashimi."
+FB-00513,ORD-01015,5.0,Dine-in,"serene, refined."
+FB-00514,ORD-01016,3.0,Delivery,takeaway box neat.
+FB-00515,ORD-01017,4.0,Delivery,white peach parfait.
+FB-00516,ORD-01018,5.0,Dine-in,"fresh sashimi, MASSHIRO set."
+FB-00517,ORD-01019,4.0,Delivery,great hojicha latte.
+FB-00518,ORD-01023,5.0,Dine-in,"friendly staff, white peach parfait."
+FB-00519,ORD-01025,5.0,Dine-in,"soft light, gentle music."
+FB-00520,ORD-01028,5.0,Dine-in,"warm service, clean presentation."
+FB-00521,ORD-01029,5.0,Dine-in,"terrace, soft light."
+FB-00522,ORD-01032,2.0,Dine-in,pricey for portion.
+FB-00523,ORD-01034,3.0,Dine-in,weekend dinner.
+FB-00524,ORD-01037,4.0,Dine-in,refined.
+FB-00525,ORD-01038,4.0,Delivery,muscat jelly.
+FB-00526,ORD-01040,3.0,Dine-in,too crowded.
+FB-00527,ORD-01043,1.0,Dine-in,"parking hard, too crowded."
+FB-00528,ORD-01048,5.0,Dine-in,"great hojicha latte, tea pairing."
+FB-00529,ORD-01050,4.0,Dine-in,near station.
+FB-00530,ORD-01052,5.0,Dine-in,"gentle music, friendly staff."
+FB-00531,ORD-01057,2.0,Dine-in,"long wait, slow kitchen."
+FB-00532,ORD-01058,4.0,Dine-in,weekend dinner.
+FB-00533,ORD-01059,5.0,Dine-in,"soft light, great hojicha latte."
+FB-00534,ORD-01060,5.0,Dine-in,"seasonal menu, fresh sashimi."
+FB-00535,ORD-01061,5.0,Delivery,"lovely garden vibe, tea pairing."
+FB-00536,ORD-01062,3.0,Dine-in,family lunch.
+FB-00537,ORD-01063,2.0,Dine-in,noisy table.
+FB-00538,ORD-01065,5.0,Dine-in,"soft light, refined."
+FB-00539,ORD-01066,4.0,Dine-in,quiet room.
+FB-00540,ORD-01067,"5,0",Dine-in,"refined, friendly staff."
+FB-00541,ORD-01068,4.0,Dine-in,serene.
+FB-00542,ORD-01069,5.0,Dine-in,"MASSHIRO set, lovely garden vibe."
+FB-00543,ORD-01072,2.0,Dine-in,small portion.
+FB-00544,ORD-01074,5.0,Dine-in,"gentle music, quiet room."
+FB-00545,ORD-01076,5.0,Dine-in,"great hojicha latte, friendly staff."
+FB-00546,ORD-01078,1.0,Dine-in,"dish arrived cold, late delivery."
+FB-00547,ORD-01079,4.0,Dine-in,gentle music.
+FB-00548,ORD-01080,5.0,Dine-in,"fresh sashimi, warm service."
+FB-00549,ORD-01083,1.0,Dine-in,staff looked rushed.
+FB-00550,ORD-01085,5.0,Dine-in,"gentle music, soft light."
+FB-00551,ORD-01086,3.0,Delivery,convenient.
+FB-00552,ORD-01088,5.0,Dine-in,"calm atmosphere, clean presentation."
+FB-00553,ORD-01091,5.0,Dine-in,"gentle music, quiet room."
+FB-00554,ORD-01092,5.0,Dine-in,"beautiful plating, warm service."
+FB-00555,ORD-01096,5.0,Dine-in,"soft light, refined."
+FB-00556,ORD-01098,4.0,Delivery,refined.
+FB-00557,ORD-01100,4.0,Dine-in,lovely garden vibe.
+FB-00558,ORD-01101,4.0,Dine-in,MASSHIRO set.
+FB-00559,ORD-01102,5.0,Dine-in,"calm atmosphere, lovely garden vibe."
+FB-00560,ORD-01103,4.0,Dine-in,muscat jelly.
+FB-00561,ORD-01104,2.0,Dine-in,"staff looked rushed, dish arrived cold."
+FB-00562,ORD-01105,4.0,Dine-in,convenient.
+FB-00563,ORD-01106,5.0,Dine-in,"refined, terrace."
+FB-00564,ORD-01107,3.0,Dine-in,long wait.
+FB-00565,ORD-01108,5.0,Delivery,"soft light, clean presentation."
+FB-00566,ORD-01109,1.0,Dine-in,parking hard.
+FB-00567,ORD-01110,4.0,Dine-in,good value.
+FB-00568,ORD-01112,3.0,Delivery,decent portion.
+FB-00569,ORD-01114,4.0,Dine-in,good value.
+FB-00570,ORD-01116,5.0,Dine-in,"white peach parfait, beautiful plating."
+FB-00571,ORD-01118,4.0,Dine-in,clean presentation.
+FB-00572,ORD-01119,5.0,Dine-in,"clean presentation, terrace."
+FB-00573,ORD-01120,4.0,Dine-in,nice location.
+FB-00574,ORD-01123,5.0,Delivery,"quiet room, beautiful plating."
+FB-00575,ORD-01126,4.0,Dine-in,terrace.
+FB-00576,ORD-01127,4.0,Dine-in,convenient.
+FB-00577,ORD-01129,"3,0",Dine-in,good value.
+FB-00578,ORD-01130,4.0,Dine-in,beautiful plating.
+FB-00579,ORD-01132,5.0,Dine-in,"clean presentation, gentle music."
+FB-00580,ORD-01134,5.0,Dine-in,"gentle music, refined."
+FB-00581,ORD-01137,5.0,Dine-in,"refined, gentle music."
+FB-00582,ORD-01140,3.0,Dine-in,convenient.
+FB-00583,ORD-01141,5.0,Dine-in,"lovely garden vibe, serene."
+FB-00584,ORD-01142,5.0,Dine-in,"calm atmosphere, great hojicha latte."
+FB-00585,ORD-01143,5.0,Dine-in,"refined, warm service."
+FB-00586,ORD-01145,2.0,Delivery,pricey for portion.
+FB-00587,ORD-01146,3.0,Dine-in,small portion.
+FB-00588,ORD-01148,4.0,Dine-in,tea pairing.
+FB-00589,ORD-01149,5.0,Dine-in,"refined, friendly staff."
+FB-00590,ORD-01150,3.0,Dine-in,small portion.
+FB-00591,ORD-01153,4.0,Dine-in,family lunch.
+FB-00592,ORD-01154,3.0,Dine-in,long wait.
+FB-00593,ORD-01155,5.0,Dine-in,"calm atmosphere, seasonal menu."
+FB-00594,ORD-01157,1.0,Delivery,"long wait, small portion."
+FB-00595,ORD-01163,5.0,Delivery,"seasonal menu, lovely garden vibe."
+FB-00596,ORD-01169,5.0,Dine-in,"soft light, white peach parfait."
+FB-00597,ORD-01170,5.0,Dine-in,"refined, great hojicha latte."
+FB-00598,ORD-01171,5.0,Dine-in,"great hojicha latte, refined."
+FB-00599,ORD-01172,2.0,Dine-in,too crowded.
+FB-00600,ORD-01173,4.0,Dine-in,convenient.
+FB-00601,ORD-01175,5.0,Dine-in,"great hojicha latte, fresh sashimi."
+FB-00602,ORD-01177,5.0,Dine-in,"warm service, terrace."
+FB-00603,ORD-01178,4.0,Dine-in,lovely garden vibe.
+FB-00604,ORD-01179,4.0,Dine-in,tea pairing.
+FB-00605,ORD-01180,4.0,Dine-in,beautiful plating.
+FB-00606,ORD-01181,4.0,Dine-in,white peach parfait.
+FB-00607,ORD-01185,3.0,Dine-in,near station.
+FB-00608,ORD-01188,5.0,Dine-in,"calm atmosphere, friendly staff."
+FB-00609,ORD-01191,5.0,Dine-in,"refined, muscat jelly."
+FB-00610,ORD-01197,4.0,Dine-in,weekend dinner.
+FB-00611,ORD-01198,4.0,Dine-in,friendly staff.
+FB-00612,ORD-01203,5.0,Dine-in,"muscat jelly, beautiful plating."
+FB-00613,ORD-01205,5.0,Dine-in,"serene, fresh sashimi."
+FB-00614,ORD-01206,4.0,Delivery,muscat jelly.
+FB-00615,ORD-01208,4.0,Dine-in,MASSHIRO set.
+FB-00616,ORD-01209,5.0,Dine-in,"lovely garden vibe, warm service."
+FB-00617,ORD-01210,5.0,Dine-in,"muscat jelly, clean presentation."
+FB-00618,ORD-01213,5.0,Dine-in,"tea pairing, serene."
+FB-00619,ORD-01214,4.0,Dine-in,clean presentation.
+FB-00620,ORD-01218,2.0,Dine-in,dish arrived cold.
+FB-00621,ORD-01222,4.0,Dine-in,beautiful plating.
+FB-00622,ORD-01224,4.0,Dine-in,family lunch.
+FB-00623,ORD-01225,5.0,Dine-in,"fresh sashimi, seasonal menu."
+FB-00624,ORD-01228,1.0,Dine-in,"small portion, dish arrived cold."
+FB-00625,ORD-01229,5.0,Delivery,"seasonal menu, warm service."
+FB-00626,ORD-01231,4.0,Delivery,terrace.
+FB-00627,ORD-01234,2.0,Dine-in,limited parking.
+FB-00628,ORD-01235,3.0,Dine-in,good value.
+FB-00629,ORD-01237,3.0,Dine-in,near station.
+FB-00630,ORD-01241,4.0,Dine-in,lovely garden vibe.
+FB-00631,ORD-01243,5.0,Dine-in,"quiet room, calm atmosphere."
+FB-00632,ORD-01245,5.0,Dine-in,"tea pairing, gentle music."
+FB-00633,ORD-01246,5.0,Dine-in,"gentle music, MASSHIRO set."
+FB-00634,ORD-01247,1.0,Dine-in,staff looked rushed.
+FB-00635,ORD-01248,3.0,Dine-in,near station.
+FB-00636,ORD-01249,4.0,Dine-in,weekend dinner.
+FB-00637,ORD-01251,3.0,Delivery,family lunch.
+FB-00638,ORD-01252,4.0,Dine-in,tea pairing.
+FB-00639,ORD-01253,5.0,Dine-in,"lovely garden vibe, calm atmosphere."
+FB-00640,ORD-01254,2.0,Dine-in,"small portion, dish arrived cold."
+FB-00641,ORD-01255,5.0,Dine-in,"terrace, warm service."
+FB-00642,ORD-01258,4.0,Dine-in,clean presentation.
+FB-00643,ORD-01259,3.0,Dine-in,near station.
+FB-00644,ORD-01260,4.0,Dine-in,soft light.
+FB-00645,ORD-01261,5.0,Dine-in,"great hojicha latte, calm atmosphere."
+FB-00646,ORD-01263,4.0,Delivery,refined.
+FB-00647,ORD-01264,4.0,Dine-in,convenient.
+FB-00648,ORD-01265,4.0,Dine-in,near station.
+FB-00649,ORD-01266,3.0,Delivery,long wait.
+FB-00650,ORD-01268,5.0,Delivery,"clean presentation, seasonal course."
+FB-00651,ORD-01269,5.0,Dine-in,"muscat jelly, clean presentation."
+FB-00652,ORD-01270,4.0,Dine-in,family lunch.
+FB-00653,ORD-01271,4.0,Delivery,gentle music.
+FB-00654,ORD-01272,1.0,Dine-in,"late delivery, noisy table."
+FB-00655,ORD-01273,3.0,Dine-in,weekend dinner.
+FB-00656,ORD-01275,5.0,Dine-in,"terrace, MASSHIRO set."
+FB-00657,ORD-01282,5.0,Dine-in,"tea pairing, friendly staff."
+FB-00658,ORD-01284,5.0,Dine-in,"friendly staff, terrace."
+FB-00659,ORD-01287,4.0,Dine-in,nice location.
+FB-00660,ORD-01291,2.0,Dine-in,cold rice.
+FB-00661,ORD-01295,5.0,Dine-in,"seasonal menu, great hojicha latte."
+FB-00662,ORD-01296,5.0,Dine-in,"quiet room, soft light."
+FB-00663,ORD-01300,5.0,Dine-in,"warm service, soft light."
+FB-00664,ORD-01305,5.0,Dine-in,"refined, great hojicha latte."
+FB-00665,ORD-01307,5.0,Dine-in,"friendly staff, seasonal course."
+FB-00666,ORD-01309,5.0,Dine-in,"beautiful plating, warm service."
+FB-00667,ORD-01311,5.0,Dine-in,"warm service, seasonal course."
+FB-00668,ORD-01312,3.0,Dine-in,long wait.
+FB-00669,ORD-01318,5.0,Dine-in,"terrace, muscat jelly."
+FB-00670,ORD-01320,5.0,Dine-in,"calm atmosphere, clean presentation."
+FB-00671,ORD-01325,5.0,Delivery,"terrace, serene."
+FB-00672,ORD-01327,1.0,Dine-in,order mixup.
+FB-00673,ORD-01329,4.0,Dine-in,tea pairing.
+FB-00674,ORD-01331,5.0,Dine-in,"quiet room, warm service."
+FB-00675,ORD-01332,3.0,Dine-in,decent portion.
+FB-00676,ORD-01333,5.0,Dine-in,"soft light, tea pairing."
+FB-00677,ORD-01336,"3,0",Delivery,weekend dinner.
+FB-00678,ORD-01337,5.0,Dine-in,"gentle music, muscat jelly."
+FB-00679,ORD-01338,2.0,Dine-in,long wait.
+FB-00680,ORD-01339,5.0,Dine-in,"refined, terrace."
+FB-00681,ORD-01344,4.0,Dine-in,calm atmosphere.
+FB-00682,ORD-01347,5.0,Dine-in,"fresh sashimi, refined."
+FB-00683,ORD-01348,3.0,Dine-in,nice location.
+FB-00684,ORD-01350,5.0,Dine-in,"lovely garden vibe, warm service."
+FB-00685,ORD-01352,5.0,Dine-in,"seasonal course, quiet room."
+FB-00686,ORD-01357,2.0,Dine-in,cold rice.
+FB-00687,ORD-01359,3.0,Dine-in,near station.
+FB-00688,ORD-01360,2.0,Dine-in,"too crowded, noisy table."
+FB-00689,ORD-01364,5.0,Dine-in,"terrace, warm service."
+FB-00690,ORD-01365,4.0,Dine-in,nice location.
+FB-00691,ORD-01366,2.0,Dine-in,order mixup.
+FB-00692,ORD-01367,4.0,Dine-in,warm service.
+FB-00693,ORD-01368,5.0,Dine-in,"white peach parfait, calm atmosphere."
+FB-00694,ORD-01371,5.0,Dine-in,"refined, white peach parfait."
+FB-00695,ORD-01372,4.0,Dine-in,convenient.
+FB-00696,ORD-01374,5.0,Dine-in,"quiet room, terrace."
+FB-00697,ORD-01375,4.0,Dine-in,calm atmosphere.
+FB-00698,ORD-01376,5.0,Delivery,"fresh sashimi, beautiful plating."
+FB-00699,ORD-01377,5.0,Dine-in,"fresh sashimi, tea pairing."
+FB-00700,ORD-01379,5.0,Dine-in,"soft light, quiet room."
+FB-00701,ORD-01384,4.0,Dine-in,gentle music.
+FB-00702,ORD-01389,4.0,Dine-in,convenient.
+FB-00703,ORD-01390,4.0,Dine-in,weekend dinner.
+FB-00704,ORD-01395,5.0,Dine-in,"beautiful plating, serene."
+FB-00705,ORD-01397,4.0,Dine-in,seasonal menu.
+FB-00706,ORD-01399,5.0,Dine-in,"serene, soft light."
+FB-00707,ORD-01402,4.0,Dine-in,soft light.
+FB-00708,ORD-01403,4.0,Dine-in,soft light.
+FB-00709,ORD-01405,4.0,Dine-in,lovely garden vibe.
+FB-00710,ORD-01409,4.0,Dine-in,lovely garden vibe.
+FB-00711,ORD-01410,3.0,Dine-in,too crowded.
+FB-00712,ORD-01411,5.0,Dine-in,"friendly staff, gentle music."
+FB-00713,ORD-01412,4.0,Dine-in,convenient.
+FB-00714,ORD-01414,5.0,Delivery,"MASSHIRO set, fresh sashimi."
+FB-00715,ORD-01417,5.0,Dine-in,"clean presentation, tea pairing."
+FB-00716,ORD-01418,3.0,Dine-in,near station.
+FB-00717,ORD-01419,5.0,Dine-in,"white peach parfait, seasonal course."
+FB-00718,ORD-01420,4.0,Dine-in,takeaway box neat.
+FB-00719,ORD-01422,3.0,Dine-in,slow kitchen.
+FB-00720,ORD-01423,4.0,Dine-in,good value.
+FB-00721,ORD-01424,4.0,Dine-in,clean presentation.
+FB-00722,ORD-01425,3.0,Dine-in,too crowded.
+FB-00723,ORD-01426,5.0,Dine-in,"terrace, tea pairing."
+FB-00724,ORD-01427,4.0,Dine-in,terrace.
+FB-00725,ORD-01428,3.0,Dine-in,
+FB-00726,ORD-01430,4.0,Dine-in,seasonal menu.
+FB-00727,ORD-01432,5.0,Dine-in,"gentle music, lovely garden vibe."
+FB-00728,ORD-01434,4.0,Dine-in,calm atmosphere.
+FB-00729,ORD-01436,2.0,Dine-in,"dish arrived cold, staff looked rushed."
+FB-00730,ORD-01437,5.0,Delivery,"refined, tea pairing."
+FB-00731,ORD-01439,5.0,Dine-in,"beautiful plating, clean presentation."
+FB-00732,ORD-01440,2.0,Dine-in,"slow kitchen, limited parking."
+FB-00733,ORD-01441,5.0,Dine-in,"refined, serene."
+FB-00734,ORD-01444,2.0,Dine-in,dish arrived cold.
+FB-00735,ORD-01446,5.0,Dine-in,"serene, tea pairing."
+FB-00736,ORD-01447,5.0,Dine-in,"tea pairing, friendly staff."
+FB-00737,ORD-01448,2.0,Delivery,"order mixup, slow kitchen."
+FB-00738,ORD-01450,5.0,Dine-in,"lovely garden vibe, seasonal menu."
+FB-00739,ORD-01452,4.0,Dine-in,lovely garden vibe.
+FB-00740,ORD-01453,3.0,Dine-in,decent portion.
+FB-00741,ORD-01454,5.0,Dine-in,"white peach parfait, calm atmosphere."
+FB-00742,ORD-01456,4.0,Delivery,calm atmosphere.
+FB-00743,ORD-01457,5.0,Delivery,"serene, friendly staff."
+FB-00744,ORD-01458,4.0,Dine-in,friendly staff.
+FB-00745,ORD-01460,5.0,Delivery,"warm service, seasonal menu."
+FB-00746,ORD-01461,"4,0",Dine-in,MASSHIRO set.
+FB-00747,ORD-01465,4.0,Dine-in,MASSHIRO set.
+FB-00748,ORD-01468,2.0,Dine-in,limited parking.
+FB-00749,ORD-01470,5.0,Dine-in,"friendly staff, MASSHIRO set."
+FB-00750,ORD-01471,5.0,Dine-in,"great hojicha latte, warm service."
+FB-00751,ORD-01472,4.0,Dine-in,near station.
+FB-00752,ORD-01477,5.0,Delivery,"beautiful plating, warm service."
+FB-00753,ORD-01478,"5,0",Dine-in,"lovely garden vibe, terrace."
+FB-00754,ORD-01479,5.0,Delivery,"refined, tea pairing."
+FB-00755,ORD-01483,2.0,Dine-in,"too crowded, dish arrived cold."
+FB-00756,ORD-01484,4.0,Dine-in,family lunch.
+FB-00757,ORD-01485,2.0,Dine-in,"long wait, cold rice."
+FB-00758,ORD-01486,3.0,Dine-in,small portion.
+FB-00759,ORD-01487,5.0,Dine-in,"tea pairing, gentle music."
+FB-00760,ORD-01488,3.0,Delivery,good value.
+FB-00761,ORD-01490,2.0,Dine-in,parking hard.
+FB-00762,ORD-01492,3.0,Dine-in,weekend dinner.
+FB-00763,ORD-01494,5.0,Dine-in,"beautiful plating, quiet room."
+FB-00764,ORD-01496,4.0,Dine-in,calm atmosphere.
+FB-00765,ORD-01497,5.0,Dine-in,"quiet room, MASSHIRO set."
+FB-00766,ORD-01500,5.0,Delivery,"gentle music, friendly staff."
+FB-00767,ORD-01501,4.0,Dine-in,calm atmosphere.
+FB-00768,ORD-01502,5.0,Dine-in,"serene, muscat jelly."
+FB-00769,ORD-01504,5.0,Delivery,"lovely garden vibe, soft light."
+FB-00770,ORD-01509,4.0,Dine-in,near station.
+FB-00771,ORD-01512,3.0,Dine-in,good value.
+FB-00772,ORD-01514,1.0,Dine-in,"too crowded, parking hard."
+FB-00773,ORD-01515,5.0,Dine-in,"seasonal course, great hojicha latte."
+FB-00774,ORD-01519,5.0,Dine-in,"white peach parfait, fresh sashimi."
+FB-00775,ORD-01522,5.0,Dine-in,"warm service, soft light."
+FB-00776,ORD-01524,"5,0",Dine-in,"friendly staff, seasonal menu."
+FB-00777,ORD-01528,4.0,Dine-in,beautiful plating.
+FB-00778,ORD-01530,4.0,Dine-in,seasonal course.
+FB-00779,ORD-01532,1.0,Dine-in,"cold rice, small portion."
+FB-00780,ORD-01543,5.0,Delivery,"muscat jelly, friendly staff."
+FB-00781,ORD-01546,"5,0",Dine-in,"white peach parfait, soft light."
+FB-00782,ORD-01547,4.0,Dine-in,great hojicha latte.
+FB-00783,ORD-01557,5.0,Dine-in,"seasonal course, terrace."
+FB-00784,ORD-01559,5.0,Dine-in,"tea pairing, warm service."
+FB-00785,ORD-01561,5.0,Delivery,"clean presentation, calm atmosphere."
+FB-00786,ORD-01564,4.0,Dine-in,friendly staff.
+FB-00787,ORD-01566,5.0,Dine-in,"white peach parfait, warm service."
+FB-00788,ORD-01567,3.0,Dine-in,long wait.
+FB-00789,ORD-01573,5.0,Delivery,"soft light, white peach parfait."
+FB-00790,ORD-01575,4.0,Dine-in,nice location.
+FB-00791,ORD-01577,"5,0",Delivery,"warm service, terrace."
+FB-00792,ORD-01578,5.0,Delivery,"beautiful plating, white peach parfait."
+FB-00793,ORD-01579,3.0,Dine-in,long wait.
+FB-00794,ORD-01580,1.0,Delivery,small portion.
+FB-00795,ORD-01581,4.0,Dine-in,seasonal course.
+FB-00796,ORD-01582,4.0,Dine-in,friendly staff.
+FB-00797,ORD-01583,5.0,Dine-in,"great hojicha latte, lovely garden vibe."
+FB-00798,ORD-01584,5.0,Delivery,"soft light, serene."
+FB-00799,ORD-01586,5.0,Dine-in,"gentle music, lovely garden vibe."
+FB-00800,ORD-01587,4.0,Dine-in,seasonal menu.
+FB-00801,ORD-01589,4.0,Dine-in,calm atmosphere.
+FB-00802,ORD-01592,5.0,Dine-in,"great hojicha latte, MASSHIRO set."
+FB-00803,ORD-01593,4.0,Delivery,quiet room.
+FB-00804,ORD-01594,2.0,Dine-in,small portion.
+FB-00805,ORD-01595,5.0,Delivery,"refined, terrace."
+FB-00806,ORD-01597,5.0,Delivery,"quiet room, beautiful plating."
+FB-00807,ORD-01598,5.0,Delivery,"white peach parfait, friendly staff."
+FB-00808,ORD-01600,5.0,Dine-in,"seasonal menu, serene."
+FB-00809,ORD-01601,5.0,Dine-in,"calm atmosphere, refined."
+FB-00810,ORD-01605,4.0,Dine-in,refined.
+FB-00811,ORD-01606,"5,0",Dine-in,"soft light, MASSHIRO set."
+FB-00812,ORD-01608,2.0,Dine-in,late delivery.
+FB-00813,ORD-01610,5.0,Dine-in,"serene, beautiful plating."
+FB-00814,ORD-01612,"3,0",Dine-in,long wait.
+FB-00815,ORD-01615,4.0,Dine-in,clean presentation.
+FB-00816,ORD-01616,4.0,Dine-in,decent portion.
+FB-00817,ORD-01619,5.0,Dine-in,"calm atmosphere, gentle music."
+FB-00818,ORD-01622,4.0,Dine-in,refined.
+FB-00819,ORD-01624,4.0,Dine-in,weekend dinner.
+FB-00820,ORD-01626,3.0,Dine-in,near station.
+FB-00821,ORD-01628,3.0,Delivery,good value.
+FB-00822,ORD-01629,5.0,Dine-in,"gentle music, quiet room."
+FB-00823,ORD-01630,5.0,Dine-in,"great hojicha latte, muscat jelly."
+FB-00824,ORD-01631,"5,0",Dine-in,"beautiful plating, muscat jelly."
+FB-00825,ORD-01634,4.0,Delivery,white peach parfait.
+FB-00826,ORD-01636,5.0,Dine-in,"warm service, terrace."
+FB-00827,ORD-01637,5.0,Delivery,"fresh sashimi, muscat jelly."
+FB-00828,ORD-01641,5.0,Dine-in,"white peach parfait, serene."
+FB-00829,ORD-01642,5.0,Dine-in,"beautiful plating, seasonal menu."
+FB-00830,ORD-01645,"4,0",Delivery,decent portion.
+FB-00831,ORD-01647,"2,0",Delivery,"dish arrived cold, too crowded."
+FB-00832,ORD-01650,5.0,Dine-in,"fresh sashimi, seasonal menu."
+FB-00833,ORD-01653,5.0,Dine-in,"fresh sashimi, tea pairing."
+FB-00834,ORD-01654,4.0,Dine-in,calm atmosphere.
+FB-00835,ORD-01655,5.0,Dine-in,"tea pairing, soft light."
+FB-00836,ORD-01656,5.0,Dine-in,"seasonal menu, friendly staff."
+FB-00837,ORD-01657,5.0,Dine-in,"gentle music, friendly staff."
+FB-00838,ORD-01659,5.0,Dine-in,"warm service, friendly staff."
+FB-00839,ORD-01664,3.0,Dine-in,good value.
+FB-00840,ORD-01666,4.0,Dine-in,serene.
+FB-00841,ORD-01667,5.0,Dine-in,"quiet room, friendly staff."
+FB-00842,ORD-01670,4.0,Dine-in,MASSHIRO set.
+FB-00843,ORD-01671,2.0,Dine-in,too crowded.
+FB-00844,ORD-01673,4.0,Dine-in,seasonal menu.
+FB-00845,ORD-01674,2.0,Dine-in,"noisy table, late delivery."
+FB-00846,ORD-01676,4.0,Dine-in,near station.
+FB-00847,ORD-01678,3.0,Dine-in,good value.
+FB-00848,ORD-01682,5.0,Dine-in,"refined, white peach parfait."
+FB-00849,ORD-01683,"5,0",Dine-in,"MASSHIRO set, seasonal course."
+FB-00850,ORD-01684,5.0,Dine-in,"fresh sashimi, friendly staff."
+FB-00851,ORD-01685,5.0,Dine-in,"soft light, muscat jelly."
+FB-00852,ORD-01687,4.0,Dine-in,takeaway box neat.
+FB-00853,ORD-01688,5.0,Dine-in,"seasonal course, beautiful plating."
+FB-00854,ORD-01690,3.0,Dine-in,decent portion.
+FB-00855,ORD-01693,5.0,Dine-in,"white peach parfait, terrace."
+FB-00856,ORD-01694,4.0,Dine-in,soft light.
+FB-00857,ORD-01695,3.0,Dine-in,long wait.
+FB-00858,ORD-01696,4.0,Dine-in,muscat jelly.
+FB-00859,ORD-01698,5.0,Dine-in,"calm atmosphere, serene."
+FB-00860,ORD-01701,5.0,Dine-in,"friendly staff, quiet room."
+FB-00861,ORD-01703,5.0,Dine-in,"fresh sashimi, seasonal menu."
+FB-00862,ORD-01704,4.0,Dine-in,weekend dinner.
+FB-00863,ORD-01706,5.0,Dine-in,"calm atmosphere, clean presentation."
+FB-00864,ORD-01707,1.0,Dine-in,cold rice.
+FB-00865,ORD-01710,5.0,Dine-in,"muscat jelly, gentle music."
+FB-00866,ORD-01712,4.0,Dine-in,white peach parfait.
+FB-00867,ORD-01716,5.0,Dine-in,"beautiful plating, fresh sashimi."
+FB-00868,ORD-01717,5.0,Delivery,"great hojicha latte, beautiful plating."
+FB-00869,ORD-01718,4.0,Dine-in,white peach parfait.
+FB-00870,ORD-01720,4.0,Dine-in,fresh sashimi.
+FB-00871,ORD-01722,4.0,Dine-in,MASSHIRO set.
+FB-00872,ORD-01723,3.0,Dine-in,decent portion.
+FB-00873,ORD-01724,5.0,Dine-in,"terrace, soft light."
+FB-00874,ORD-01726,5.0,Dine-in,"lovely garden vibe, beautiful plating."
+FB-00875,ORD-01727,5.0,Dine-in,"tea pairing, MASSHIRO set."
+FB-00876,ORD-01728,3.0,Dine-in,good value.
+FB-00877,ORD-01729,1.0,Dine-in,parking hard.
+FB-00878,ORD-01730,5.0,Dine-in,"great hojicha latte, calm atmosphere."
+FB-00879,ORD-01732,3.0,Dine-in,small portion.
+FB-00880,ORD-01734,"3,0",Dine-in,family lunch.
+FB-00881,ORD-01737,4.0,Delivery,family lunch.
+FB-00882,ORD-01738,3.0,Dine-in,near station.
+FB-00883,ORD-01739,5.0,Dine-in,"lovely garden vibe, white peach parfait."
+FB-00884,ORD-01740,4.0,Dine-in,
+FB-00885,ORD-01743,1.0,Dine-in,"dish arrived cold, noisy table."
+FB-00886,ORD-01744,4.0,Dine-in,beautiful plating.
+FB-00887,ORD-01745,5.0,Dine-in,"MASSHIRO set, clean presentation."
+FB-00888,ORD-01746,4.0,Dine-in,great hojicha latte.
+FB-00889,ORD-01748,2.0,Dine-in,parking hard.
+FB-00890,ORD-01749,"5,0",Dine-in,"calm atmosphere, muscat jelly."
+FB-00891,ORD-01750,5.0,Dine-in,"lovely garden vibe, fresh sashimi."
+FB-00892,ORD-01751,4.0,Dine-in,terrace.
+FB-00893,ORD-01755,4.0,Dine-in,decent portion.
+FB-00894,ORD-01756,4.0,Dine-in,serene.
+FB-00895,ORD-01757,4.0,Dine-in,calm atmosphere.
+FB-00896,ORD-01758,4.0,Dine-in,soft light.
+FB-00897,ORD-01760,2.0,Delivery,
+FB-00898,ORD-01765,5.0,Dine-in,"tea pairing, gentle music."
+FB-00899,ORD-01766,4.0,Delivery,tea pairing.
+FB-00900,ORD-01767,5.0,Dine-in,"lovely garden vibe, MASSHIRO set."
+FB-00901,ORD-01768,5.0,Dine-in,"great hojicha latte, lovely garden vibe."
+FB-00902,ORD-01770,5.0,Dine-in,"soft light, seasonal menu."
+FB-00903,ORD-01771,3.0,Dine-in,near station.
+FB-00904,ORD-01773,3.0,Dine-in,too crowded.
+FB-00905,ORD-01774,5.0,Dine-in,"lovely garden vibe, tea pairing."
+FB-00906,ORD-01775,5.0,Delivery,"tea pairing, seasonal menu."
+FB-00907,ORD-01780,4.0,Dine-in,friendly staff.
+FB-00908,ORD-01781,4.0,Dine-in,lovely garden vibe.
+FB-00909,ORD-01783,3.0,Delivery,near station.
+FB-00910,ORD-01784,4.0,Dine-in,decent portion.
+FB-00911,ORD-01790,5.0,Dine-in,"great hojicha latte, seasonal course."
+FB-00912,ORD-01795,3.0,Dine-in,slow kitchen.
+FB-00913,ORD-01802,5.0,Dine-in,"seasonal course, MASSHIRO set."
+FB-00914,ORD-01804,4.0,Dine-in,muscat jelly.
+FB-00915,ORD-01805,4.0,Dine-in,
+FB-00916,ORD-01806,3.0,Dine-in,decent portion.
+FB-00917,ORD-01808,4.0,Dine-in,lovely garden vibe.
+FB-00918,ORD-01809,5.0,Dine-in,"terrace, soft light."
+FB-00919,ORD-01811,3.0,Dine-in,long wait.
+FB-00920,ORD-01812,5.0,Dine-in,"white peach parfait, friendly staff."
+FB-00921,ORD-01813,2.0,Dine-in,"cold rice, limited parking."
+FB-00922,ORD-01815,5.0,Dine-in,"beautiful plating, white peach parfait."
+FB-00923,ORD-01818,1.0,Delivery,pricey for portion.
+FB-00924,ORD-01819,5.0,Delivery,"terrace, gentle music."
+FB-00925,ORD-01820,5.0,Dine-in,"seasonal course, MASSHIRO set."
+FB-00926,ORD-01822,4.0,Delivery,near station.
+FB-00927,ORD-01824,4.0,Dine-in,family lunch.
+FB-00928,ORD-01827,4.0,Dine-in,friendly staff.
+FB-00929,ORD-01830,"5,0",Dine-in,"fresh sashimi, seasonal course."
+FB-00930,ORD-01834,5.0,Delivery,"beautiful plating, tea pairing."
+FB-00931,ORD-01837,4.0,Dine-in,nice location.
+FB-00932,ORD-01841,5.0,Dine-in,"muscat jelly, quiet room."
+FB-00933,ORD-01843,"5,0",Dine-in,"friendly staff, MASSHIRO set."
+FB-00934,ORD-01844,4.0,Dine-in,weekend dinner.
+FB-00935,ORD-01845,5.0,Dine-in,"white peach parfait, seasonal course."
+FB-00936,ORD-01848,4.0,Dine-in,gentle music.
+FB-00937,ORD-01849,4.0,Dine-in,serene.
+FB-00938,ORD-01850,5.0,Dine-in,"calm atmosphere, fresh sashimi."
+FB-00939,ORD-01852,5.0,Dine-in,"serene, quiet room."
+FB-00940,ORD-01853,5.0,Delivery,"serene, terrace."
+FB-00941,ORD-01855,4.0,Delivery,lovely garden vibe.
+FB-00942,ORD-01861,5.0,Dine-in,"serene, clean presentation."
+FB-00943,ORD-01862,4.0,Delivery,seasonal menu.
+FB-00944,ORD-01864,4.0,Dine-in,soft light.
+FB-00945,ORD-01867,2.0,Delivery,limited parking.
+FB-00946,ORD-01868,4.0,Dine-in,warm service.
+FB-00947,ORD-01870,"5,0",Dine-in,"friendly staff, quiet room."
+FB-00948,ORD-01872,4.0,Dine-in,lovely garden vibe.
+FB-00949,ORD-01877,5.0,Delivery,"fresh sashimi, seasonal menu."
+FB-00950,ORD-01879,4.0,Dine-in,warm service.
+FB-00951,ORD-01882,4.0,Dine-in,good value.
+FB-00952,ORD-01885,4.0,Dine-in,friendly staff.
+FB-00953,ORD-01889,3.0,Delivery,decent portion.
+FB-00954,ORD-01890,5.0,Dine-in,"lovely garden vibe, warm service."
+FB-00955,ORD-01895,5.0,Dine-in,"quiet room, tea pairing."
+FB-00956,ORD-01897,5.0,Dine-in,"MASSHIRO set, seasonal menu."
+FB-00957,ORD-01898,4.0,Dine-in,fresh sashimi.
+FB-00958,ORD-01901,4.0,Dine-in,great hojicha latte.
+FB-00959,ORD-01902,5.0,Delivery,"seasonal course, soft light."
+FB-00960,ORD-01903,5.0,Dine-in,"gentle music, tea pairing."
+FB-00961,ORD-01905,3.0,Dine-in,slow kitchen.
+FB-00962,ORD-01907,5.0,Dine-in,"clean presentation, soft light."
+FB-00963,ORD-01911,4.0,Dine-in,muscat jelly.
+FB-00964,ORD-01912,5.0,Dine-in,"refined, gentle music."
+FB-00965,ORD-01915,5.0,Dine-in,"friendly staff, muscat jelly."
+FB-00966,ORD-01916,4.0,Dine-in,seasonal menu.
+FB-00967,ORD-01920,4.0,Dine-in,good value.
+FB-00968,ORD-01922,5.0,Dine-in,"tea pairing, friendly staff."
+FB-00969,ORD-01923,3.0,Delivery,small portion.
+FB-00970,ORD-01924,2.0,Dine-in,cold rice.
+FB-00971,ORD-01925,5.0,Dine-in,"clean presentation, tea pairing."
+FB-00972,ORD-01926,5.0,Dine-in,"gentle music, muscat jelly."
+FB-00973,ORD-01929,2.0,Delivery,"slow kitchen, too crowded."
+FB-00974,ORD-01930,4.0,Dine-in,great hojicha latte.
+FB-00975,ORD-01931,5.0,Delivery,"white peach parfait, fresh sashimi."
+FB-00976,ORD-01932,4.0,Dine-in,takeaway box neat.
+FB-00977,ORD-01935,4.0,Dine-in,beautiful plating.
+FB-00978,ORD-01938,5.0,Dine-in,"terrace, great hojicha latte."
+FB-00979,ORD-01940,2.0,Dine-in,"noisy table, long wait."
+FB-00980,ORD-01941,5.0,Delivery,"lovely garden vibe, seasonal menu."
+FB-00981,ORD-01943,"1,0",Delivery,"dish arrived cold, order mixup."
+FB-00982,ORD-01946,2.0,Dine-in,"staff looked rushed, late delivery."
+FB-00983,ORD-01947,4.0,Dine-in,clean presentation.
+FB-00984,ORD-01950,5.0,Delivery,"gentle music, quiet room."
+FB-00985,ORD-01951,5.0,Dine-in,"beautiful plating, refined."
+FB-00986,ORD-01953,"5,0",Dine-in,"MASSHIRO set, serene."
+FB-00987,ORD-01954,3.0,Dine-in,convenient.
+FB-00988,ORD-01956,3.0,Dine-in,convenient.
+FB-00989,ORD-01958,2.0,Dine-in,parking hard.
+FB-00990,ORD-01963,5.0,Dine-in,"great hojicha latte, refined."
+FB-00991,ORD-01968,5.0,Dine-in,"lovely garden vibe, muscat jelly."
+FB-00992,ORD-01970,5.0,Dine-in,"muscat jelly, terrace."
+FB-00993,ORD-01971,5.0,Dine-in,"friendly staff, lovely garden vibe."
+FB-00994,ORD-01974,5.0,Dine-in,"muscat jelly, white peach parfait."
+FB-00995,ORD-01975,5.0,Dine-in,"calm atmosphere, tea pairing."
+FB-00996,ORD-01978,5.0,Delivery,"refined, fresh sashimi."
+FB-00997,ORD-01979,4.0,Dine-in,friendly staff.
+FB-00998,ORD-01981,5.0,Dine-in,"warm service, MASSHIRO set."
+FB-00999,ORD-01982,4.0,Dine-in,takeaway box neat.
+FB-01000,ORD-01985,5.0,Dine-in,"white peach parfait, MASSHIRO set."
+FB-01001,ORD-01988,3.0,Dine-in,convenient.
+FB-01002,ORD-01989,5.0,Dine-in,"white peach parfait, serene."
+FB-01003,ORD-01992,3.0,Dine-in,too crowded.
+FB-01004,ORD-01996,5.0,Delivery,"lovely garden vibe, tea pairing."
+FB-01005,ORD-01997,3.0,Dine-in,small portion.
+FB-01006,ORD-01998,3.0,Delivery,nice location.
+FB-01007,ORD-01999,3.0,Dine-in,slow kitchen.
+FB-01008,ORD-02001,4.0,Dine-in,lovely garden vibe.
+FB-01009,ORD-02002,3.0,Dine-in,small portion.
+FB-01010,ORD-02004,5.0,Dine-in,"soft light, MASSHIRO set."
+FB-01011,ORD-02005,1.0,Dine-in,"parking hard, cold rice."
+FB-01012,ORD-02006,5.0,Dine-in,
+FB-01013,ORD-02010,3.0,Delivery,good value.
+FB-01014,ORD-02012,5.0,Dine-in,"tea pairing, great hojicha latte."
+FB-01015,ORD-02013,5.0,Dine-in,"refined, seasonal course."
+FB-01016,ORD-02016,3.0,Dine-in,long wait.
+FB-01017,ORD-02017,5.0,Delivery,"muscat jelly, fresh sashimi."
+FB-01018,ORD-02018,4.0,Dine-in,near station.
+FB-01019,ORD-02019,3.0,Dine-in,decent portion.
+FB-01020,ORD-02025,5.0,Dine-in,"white peach parfait, lovely garden vibe."
+FB-01021,ORD-02027,4.0,Dine-in,calm atmosphere.
+FB-01022,ORD-02034,4.0,Dine-in,nice location.
+FB-01023,ORD-02035,5.0,Delivery,"great hojicha latte, MASSHIRO set."
+FB-01024,ORD-02036,5.0,Dine-in,"great hojicha latte, fresh sashimi."
+FB-01025,ORD-02037,"5,0",Dine-in,"lovely garden vibe, beautiful plating."
+FB-01026,ORD-02039,2.0,Dine-in,cold rice.
+FB-01027,ORD-02041,3.0,Dine-in,near station.
+FB-01028,ORD-02042,3.0,Dine-in,too crowded.
+FB-01029,ORD-02043,5.0,Dine-in,"MASSHIRO set, clean presentation."
+FB-01030,ORD-02047,5.0,Dine-in,
+FB-01031,ORD-02049,4.0,Dine-in,serene.
+FB-01032,ORD-02051,1.0,Dine-in,"late delivery, limited parking."
+FB-01033,ORD-02054,3.0,Dine-in,small portion.
+FB-01034,ORD-02055,4.0,Dine-in,tea pairing.
+FB-01035,ORD-02056,3.0,Dine-in,weekend dinner.
+FB-01036,ORD-02057,3.0,Dine-in,convenient.
+FB-01037,ORD-02059,5.0,Dine-in,"terrace, lovely garden vibe."
+FB-01038,ORD-02062,3.0,Dine-in,too crowded.
+FB-01039,ORD-02063,4.0,Dine-in,calm atmosphere.
+FB-01040,ORD-02064,4.0,Dine-in,lovely garden vibe.
+FB-01041,ORD-02065,5.0,Dine-in,"great hojicha latte, lovely garden vibe."
+FB-01042,ORD-02069,5.0,Dine-in,"serene, gentle music."
+FB-01043,ORD-02071,5.0,Dine-in,"gentle music, warm service."
+FB-01044,ORD-02072,4.0,Dine-in,tea pairing.
+FB-01045,ORD-02075,5.0,Dine-in,"friendly staff, tea pairing."
+FB-01046,ORD-02081,4.0,Dine-in,warm service.
+FB-01047,ORD-02082,4.0,Dine-in,serene.
+FB-01048,ORD-02083,3.0,Dine-in,long wait.
+FB-01049,ORD-02084,3.0,Dine-in,decent portion.
+FB-01050,ORD-02085,2.0,Dine-in,"cold rice, long wait."
+FB-01051,ORD-02088,4.0,Dine-in,beautiful plating.
+FB-01052,ORD-02089,3.0,Dine-in,long wait.
+FB-01053,ORD-02090,5.0,Delivery,"great hojicha latte, muscat jelly."
+FB-01054,ORD-02091,2.0,Dine-in,noisy table.
+FB-01055,ORD-02092,4.0,Delivery,beautiful plating.
+FB-01056,ORD-02095,3.0,Dine-in,too crowded.
+FB-01057,ORD-02096,5.0,Dine-in,"seasonal course, calm atmosphere."
+FB-01058,ORD-02098,4.0,Dine-in,weekend dinner.
+FB-01059,ORD-02099,4.0,Dine-in,clean presentation.
+FB-01060,ORD-02101,4.0,Dine-in,muscat jelly.
+FB-01061,ORD-02102,4.0,Dine-in,near station.
+FB-01062,ORD-02103,5.0,Dine-in,"warm service, white peach parfait."
+FB-01063,ORD-02104,1.0,Dine-in,small portion.
+FB-01064,ORD-02107,4.0,Dine-in,quiet room.
+FB-01065,ORD-02108,2.0,Delivery,limited parking.
+FB-01066,ORD-02110,5.0,Dine-in,"warm service, lovely garden vibe."
+FB-01067,ORD-02112,5.0,Dine-in,"MASSHIRO set, gentle music."
+FB-01068,ORD-02113,"5,0",Dine-in,"calm atmosphere, lovely garden vibe."
+FB-01069,ORD-02114,4.0,Dine-in,takeaway box neat.
+FB-01070,ORD-02119,5.0,Dine-in,"warm service, seasonal course."
+FB-01071,ORD-02120,4.0,Delivery,seasonal course.
+FB-01072,ORD-02122,5.0,Delivery,"seasonal course, clean presentation."
+FB-01073,ORD-02123,5.0,Dine-in,"warm service, fresh sashimi."
+FB-01074,ORD-02126,5.0,Dine-in,"terrace, muscat jelly."
+FB-01075,ORD-02130,3.0,Dine-in,family lunch.
+FB-01076,ORD-02131,2.0,Dine-in,"cold rice, order mixup."
+FB-01077,ORD-02132,3.0,Delivery,nice location.
+FB-01078,ORD-02133,3.0,Dine-in,small portion.
+FB-01079,ORD-02135,3.0,Dine-in,takeaway box neat.
+FB-01080,ORD-02136,2.0,Dine-in,"order mixup, long wait."
+FB-01081,ORD-02137,5.0,Dine-in,"friendly staff, warm service."
+FB-01082,ORD-02143,4.0,Dine-in,seasonal menu.
+FB-01083,ORD-02145,5.0,Dine-in,"clean presentation, gentle music."
+FB-01084,ORD-02147,5.0,Dine-in,"seasonal course, white peach parfait."
+FB-01085,ORD-02148,5.0,Delivery,"seasonal course, beautiful plating."
+FB-01086,ORD-02149,4.0,Delivery,convenient.
+FB-01087,ORD-02152,4.0,Delivery,serene.
+FB-01088,ORD-02154,3.0,Dine-in,weekend dinner.
+FB-01089,ORD-02156,5.0,Delivery,"fresh sashimi, MASSHIRO set."
+FB-01090,ORD-02157,4.0,Dine-in,warm service.
+FB-01091,ORD-02159,3.0,Dine-in,decent portion.
+FB-01092,ORD-02160,5.0,Dine-in,"friendly staff, gentle music."
+FB-01093,ORD-02161,3.0,Dine-in,weekend dinner.
+FB-01094,ORD-02163,5.0,Dine-in,"white peach parfait, fresh sashimi."
+FB-01095,ORD-02165,5.0,Dine-in,"seasonal course, friendly staff."
+FB-01096,ORD-02167,5.0,Dine-in,"white peach parfait, serene."
+FB-01097,ORD-02168,"3,0",Delivery,small portion.
+FB-01098,ORD-02169,4.0,Dine-in,friendly staff.
+FB-01099,ORD-02170,4.0,Dine-in,decent portion.
+FB-01100,ORD-02171,3.0,Dine-in,small portion.
+FB-01101,ORD-02175,5.0,Dine-in,"fresh sashimi, muscat jelly."
+FB-01102,ORD-02176,4.0,Dine-in,white peach parfait.
+FB-01103,ORD-02179,5.0,Dine-in,"seasonal menu, quiet room."
+FB-01104,ORD-02181,3.0,Dine-in,long wait.
+FB-01105,ORD-02184,3.0,Dine-in,slow kitchen.
+FB-01106,ORD-02185,5.0,Dine-in,"tea pairing, seasonal course."
+FB-01107,ORD-02186,4.0,Delivery,weekend dinner.
+FB-01108,ORD-02188,4.0,Dine-in,seasonal menu.
+FB-01109,ORD-02190,4.0,Dine-in,white peach parfait.
+FB-01110,ORD-02192,4.0,Dine-in,beautiful plating.
+FB-01111,ORD-02194,5.0,Delivery,"seasonal menu, seasonal course."
+FB-01112,ORD-02195,4.0,Dine-in,friendly staff.
+FB-01113,ORD-02197,5.0,Dine-in,"clean presentation, MASSHIRO set."
+FB-01114,ORD-02199,4.0,Delivery,tea pairing.
+FB-01115,ORD-02208,4.0,Dine-in,near station.
+FB-01116,ORD-02209,3.0,Dine-in,good value.
+FB-01117,ORD-02210,5.0,Dine-in,"MASSHIRO set, quiet room."
+FB-01118,ORD-02211,5.0,Dine-in,"clean presentation, warm service."
+FB-01119,ORD-02212,4.0,Dine-in,decent portion.
+FB-01120,ORD-02214,4.0,Dine-in,clean presentation.
+FB-01121,ORD-02217,4.0,Dine-in,beautiful plating.
+FB-01122,ORD-02218,4.0,Dine-in,beautiful plating.
+FB-01123,ORD-02219,4.0,Dine-in,seasonal course.
+FB-01124,ORD-02220,5.0,Dine-in,"great hojicha latte, friendly staff."
+FB-01125,ORD-02221,3.0,Dine-in,long wait.
+FB-01126,ORD-02225,4.0,Delivery,MASSHIRO set.
+FB-01127,ORD-02226,5.0,Dine-in,"great hojicha latte, clean presentation."
+FB-01128,ORD-02227,5.0,Dine-in,"calm atmosphere, muscat jelly."
+FB-01129,ORD-02228,5.0,Dine-in,"terrace, gentle music."
+FB-01130,ORD-02229,4.0,Dine-in,family lunch.
+FB-01131,ORD-02230,4.0,Dine-in,warm service.
+FB-01132,ORD-02231,1.0,Dine-in,late delivery.
+FB-01133,ORD-02233,3.0,Dine-in,slow kitchen.
+FB-01134,ORD-02235,5.0,Delivery,"serene, muscat jelly."
+FB-01135,ORD-02236,5.0,Dine-in,"calm atmosphere, terrace."
+FB-01136,ORD-02241,2.0,Dine-in,dish arrived cold.
+FB-01137,ORD-02243,4.0,Dine-in,nice location.
+FB-01138,ORD-02244,5.0,Dine-in,"white peach parfait, fresh sashimi."
+FB-01139,ORD-02246,5.0,Dine-in,"clean presentation, great hojicha latte."
+FB-01140,ORD-02247,4.0,Dine-in,warm service.
+FB-01141,ORD-02250,3.0,Dine-in,near station.
+FB-01142,ORD-02255,5.0,Dine-in,"tea pairing, quiet room."
+FB-01143,ORD-02256,"5,0",Dine-in,"great hojicha latte, refined."
+FB-01144,ORD-02258,5.0,Dine-in,"gentle music, soft light."
+FB-01145,ORD-02264,5.0,Dine-in,"warm service, terrace."
+FB-01146,ORD-02266,"3,0",Dine-in,good value.
+FB-01147,ORD-02267,3.0,Delivery,nice location.
+FB-01148,ORD-02268,5.0,Dine-in,"terrace, white peach parfait."
+FB-01149,ORD-02269,5.0,Dine-in,"seasonal menu, refined."
+FB-01150,ORD-02272,5.0,Dine-in,"friendly staff, quiet room."
+FB-01151,ORD-02273,4.0,Dine-in,takeaway box neat.
+FB-01152,ORD-02274,4.0,Dine-in,takeaway box neat.
+FB-01153,ORD-02275,4.0,Dine-in,decent portion.
+FB-01154,ORD-02276,4.0,Dine-in,takeaway box neat.
+FB-01155,ORD-02277,4.0,Delivery,nice location.
+FB-01156,ORD-02278,5.0,Dine-in,"serene, calm atmosphere."
+FB-01157,ORD-02279,1.0,Dine-in,small portion.
+FB-01158,ORD-02281,4.0,Dine-in,seasonal course.
+FB-01159,ORD-02283,5.0,Dine-in,"great hojicha latte, warm service."
+FB-01160,ORD-02284,5.0,Delivery,"seasonal menu, great hojicha latte."
+FB-01161,ORD-02285,4.0,Dine-in,family lunch.
+FB-01162,ORD-02291,4.0,Delivery,near station.
+FB-01163,ORD-02292,3.0,Dine-in,takeaway box neat.
+FB-01164,ORD-02293,5.0,Delivery,"gentle music, white peach parfait."
+FB-01165,ORD-02294,4.0,Dine-in,decent portion.
+FB-01166,ORD-02299,5.0,Dine-in,"clean presentation, soft light."
+FB-01167,ORD-02301,"5,0",Delivery,"soft light, seasonal menu."
+FB-01168,ORD-02302,4.0,Dine-in,friendly staff.
+FB-01169,ORD-02303,5.0,Dine-in,"seasonal course, beautiful plating."
+FB-01170,ORD-02307,5.0,Dine-in,"great hojicha latte, terrace."
+FB-01171,ORD-02310,4.0,Dine-in,near station.
+FB-01172,ORD-02311,2.0,Dine-in,too crowded.
+FB-01173,ORD-02318,2.0,Dine-in,"parking hard, pricey for portion."
+FB-01174,ORD-02324,3.0,Dine-in,good value.
+FB-01175,ORD-02332,2.0,Dine-in,"late delivery, long wait."
+FB-01176,ORD-02333,5.0,Dine-in,"quiet room, white peach parfait."
+FB-01177,ORD-02334,5.0,Dine-in,"terrace, seasonal course."
+FB-01178,ORD-02335,5.0,Delivery,"quiet room, gentle music."
+FB-01179,ORD-02336,5.0,Dine-in,"MASSHIRO set, seasonal menu."
+FB-01180,ORD-02338,3.0,Dine-in,small portion.
+FB-01181,ORD-02339,4.0,Dine-in,tea pairing.
+FB-01182,ORD-02341,4.0,Dine-in,white peach parfait.
+FB-01183,ORD-02343,1.0,Dine-in,late delivery.
+FB-01184,ORD-02345,5.0,Dine-in,"MASSHIRO set, white peach parfait."
+FB-01185,ORD-02350,3.0,Dine-in,weekend dinner.
+FB-01186,ORD-02352,3.0,Dine-in,small portion.
+FB-01187,ORD-02355,5.0,Dine-in,"quiet room, friendly staff."
+FB-01188,ORD-02356,5.0,Delivery,"clean presentation, great hojicha latte."
+FB-01189,ORD-02358,5.0,Dine-in,"terrace, quiet room."
+FB-01190,ORD-02359,5.0,Dine-in,"MASSHIRO set, seasonal course."
+FB-01191,ORD-02360,5.0,Dine-in,"warm service, great hojicha latte."
+FB-01192,ORD-02363,5.0,Dine-in,"MASSHIRO set, calm atmosphere."
+FB-01193,ORD-02364,5.0,Dine-in,"soft light, terrace."
+FB-01194,ORD-02365,5.0,Dine-in,"refined, terrace."
+FB-01195,ORD-02366,4.0,Dine-in,serene.
+FB-01196,ORD-02368,4.0,Dine-in,MASSHIRO set.
+FB-01197,ORD-02369,4.0,Dine-in,weekend dinner.
+FB-01198,ORD-02370,5.0,Delivery,"tea pairing, fresh sashimi."
+FB-01199,ORD-02373,5.0,Dine-in,"white peach parfait, calm atmosphere."
+FB-01200,ORD-02375,5.0,Dine-in,"great hojicha latte, lovely garden vibe."
+FB-01201,ORD-02378,5.0,Delivery,"fresh sashimi, seasonal menu."
+FB-01202,ORD-02379,2.0,Dine-in,"parking hard, order mixup."
+FB-01203,ORD-02380,5.0,Dine-in,"MASSHIRO set, lovely garden vibe."
+FB-01204,ORD-02382,5.0,Dine-in,"beautiful plating, refined."
+FB-01205,ORD-02383,5.0,Dine-in,"gentle music, seasonal menu."
+FB-01206,ORD-02384,3.0,Dine-in,family lunch.
+FB-01207,ORD-02385,4.0,Dine-in,white peach parfait.
+FB-01208,ORD-02386,4.0,Dine-in,convenient.
+FB-01209,ORD-02387,2.0,Dine-in,"long wait, limited parking."
+FB-01210,ORD-02390,4.0,Dine-in,MASSHIRO set.
+FB-01211,ORD-02392,5.0,Dine-in,"great hojicha latte, tea pairing."
+FB-01212,ORD-02398,5.0,Dine-in,"seasonal course, muscat jelly."
+FB-01213,ORD-02401,5.0,Dine-in,"refined, gentle music."
+FB-01214,ORD-02402,3.0,Dine-in,too crowded.
+FB-01215,ORD-02404,5.0,Dine-in,"MASSHIRO set, calm atmosphere."
+FB-01216,ORD-02405,5.0,Dine-in,"refined, lovely garden vibe."
+FB-01217,ORD-02411,5.0,Dine-in,"calm atmosphere, soft light."
+FB-01218,ORD-02412,5.0,Dine-in,"serene, lovely garden vibe."
+FB-01219,ORD-02413,5.0,Delivery,"refined, gentle music."
+FB-01220,ORD-02414,5.0,Dine-in,"fresh sashimi, beautiful plating."
+FB-01221,ORD-02417,5.0,Delivery,"seasonal course, terrace."
+FB-01222,ORD-02418,3.0,Dine-in,too crowded.
+FB-01223,ORD-02419,5.0,Dine-in,"fresh sashimi, clean presentation."
+FB-01224,ORD-02421,4.0,Dine-in,fresh sashimi.
+FB-01225,ORD-02422,3.0,Dine-in,convenient.
+FB-01226,ORD-02423,5.0,Dine-in,"tea pairing, terrace."
+FB-01227,ORD-02428,5.0,Dine-in,"seasonal menu, quiet room."
+FB-01228,ORD-02429,4.0,Dine-in,seasonal course.
+FB-01229,ORD-02431,4.0,Dine-in,muscat jelly.
+FB-01230,ORD-02434,5.0,Dine-in,"warm service, MASSHIRO set."
+FB-01231,ORD-02436,5.0,Dine-in,"MASSHIRO set, muscat jelly."
+FB-01232,ORD-02438,4.0,Dine-in,convenient.
+FB-01233,ORD-02441,5.0,Dine-in,"gentle music, terrace."
+FB-01234,ORD-02442,5.0,Dine-in,"quiet room, white peach parfait."
+FB-01235,ORD-02443,4.0,Dine-in,serene.
+FB-01236,ORD-02444,3.0,Dine-in,convenient.
+FB-01237,ORD-02445,5.0,Dine-in,"seasonal course, white peach parfait."
+FB-01238,ORD-02452,5.0,Dine-in,"seasonal course, tea pairing."
+FB-01239,ORD-02453,2.0,Dine-in,cold rice.
+FB-01240,ORD-02458,5.0,Dine-in,"refined, friendly staff."
+FB-01241,ORD-02459,"5,0",Delivery,"friendly staff, white peach parfait."
+FB-01242,ORD-02462,4.0,Dine-in,great hojicha latte.
+FB-01243,ORD-02463,5.0,Dine-in,"white peach parfait, friendly staff."
+FB-01244,ORD-02467,1.0,Delivery,order mixup.
+FB-01245,ORD-02468,5.0,Dine-in,"seasonal menu, great hojicha latte."
+FB-01246,ORD-02470,4.0,Dine-in,convenient.
+FB-01247,ORD-02471,2.0,Dine-in,too crowded.
+FB-01248,ORD-02473,5.0,Dine-in,"white peach parfait, beautiful plating."
+FB-01249,ORD-02474,"5,0",Dine-in,"quiet room, friendly staff."
+FB-01250,ORD-02475,3.0,Dine-in,long wait.
+FB-01251,ORD-02478,1.0,Dine-in,"dish arrived cold, cold rice."
+FB-01252,ORD-02484,5.0,Dine-in,"calm atmosphere, great hojicha latte."
+FB-01253,ORD-02485,5.0,Delivery,"tea pairing, MASSHIRO set."
+FB-01254,ORD-02486,5.0,Dine-in,"quiet room, great hojicha latte."
+FB-01255,ORD-02488,5.0,Dine-in,"quiet room, white peach parfait."
+FB-01256,ORD-02489,5.0,Dine-in,"warm service, serene."
+FB-01257,ORD-02493,3.0,Dine-in,long wait.
+FB-01258,ORD-02494,5.0,Dine-in,"gentle music, quiet room."
+FB-01259,ORD-02496,5.0,Dine-in,"tea pairing, warm service."
+FB-01260,ORD-02498,5.0,Dine-in,"tea pairing, great hojicha latte."
+FB-01261,ORD-02499,4.0,Dine-in,serene.
+FB-01262,ORD-02500,5.0,Dine-in,"great hojicha latte, refined."
+FB-01263,ORD-02502,2.0,Dine-in,"staff looked rushed, late delivery."
+FB-01264,ORD-02504,5.0,Dine-in,"clean presentation, white peach parfait."
+FB-01265,ORD-02506,4.0,Dine-in,terrace.
+FB-01266,ORD-02507,1.0,Dine-in,"dish arrived cold, parking hard."
+FB-01267,ORD-02510,4.0,Dine-in,terrace.
+FB-01268,ORD-02511,5.0,Dine-in,"clean presentation, warm service."
+FB-01269,ORD-02512,4.0,Dine-in,lovely garden vibe.
+FB-01270,ORD-02513,5.0,Delivery,"lovely garden vibe, friendly staff."
+FB-01271,ORD-02514,5.0,Dine-in,"seasonal menu, tea pairing."
+FB-01272,ORD-02515,3.0,Delivery,family lunch.
+FB-01273,ORD-02518,5.0,Dine-in,"quiet room, soft light."
+FB-01274,ORD-02520,2.0,Dine-in,"staff looked rushed, slow kitchen."
+FB-01275,ORD-02521,3.0,Dine-in,long wait.
+FB-01276,ORD-02524,5.0,Dine-in,"calm atmosphere, seasonal menu."
+FB-01277,ORD-02526,4.0,Dine-in,good value.
+FB-01278,ORD-02527,4.0,Dine-in,friendly staff.
+FB-01279,ORD-02534,5.0,Dine-in,"soft light, seasonal course."
+FB-01280,ORD-02535,4.0,Dine-in,near station.
+FB-01281,ORD-02536,5.0,Dine-in,"tea pairing, warm service."
+FB-01282,ORD-02547,5.0,Dine-in,"MASSHIRO set, soft light."
+FB-01283,ORD-02548,4.0,Delivery,takeaway box neat.
+FB-01284,ORD-02549,5.0,Dine-in,"lovely garden vibe, white peach parfait."
+FB-01285,ORD-02552,4.0,Dine-in,tea pairing.
+FB-01286,ORD-02554,5.0,Dine-in,"MASSHIRO set, warm service."
+FB-01287,ORD-02555,5.0,Dine-in,"quiet room, seasonal menu."
+FB-01288,ORD-02556,4.0,Dine-in,beautiful plating.
+FB-01289,ORD-02557,5.0,Dine-in,"beautiful plating, quiet room."
+FB-01290,ORD-02559,5.0,Dine-in,"lovely garden vibe, clean presentation."
+FB-01291,ORD-02565,5.0,Dine-in,"refined, fresh sashimi."
+FB-01292,ORD-02566,4.0,Dine-in,quiet room.
+FB-01293,ORD-02568,3.0,Dine-in,family lunch.
+FB-01294,ORD-02570,"3,0",Delivery,decent portion.
+FB-01295,ORD-02571,4.0,Dine-in,serene.
+FB-01296,ORD-02577,5.0,Dine-in,"calm atmosphere, clean presentation."
+FB-01297,ORD-02578,5.0,Dine-in,"beautiful plating, serene."
+FB-01298,ORD-02580,5.0,Dine-in,"quiet room, muscat jelly."
+FB-01299,ORD-02582,4.0,Dine-in,convenient.
+FB-01300,ORD-02585,4.0,Dine-in,beautiful plating.
+FB-01301,ORD-02586,5.0,Dine-in,"fresh sashimi, calm atmosphere."
+FB-01302,ORD-02587,4.0,Dine-in,fresh sashimi.
+FB-01303,ORD-02590,4.0,Dine-in,beautiful plating.
+FB-01304,ORD-02593,5.0,Dine-in,"muscat jelly, great hojicha latte."
+FB-01305,ORD-02594,5.0,Dine-in,"calm atmosphere, clean presentation."
+FB-01306,ORD-02595,5.0,Dine-in,"seasonal menu, soft light."
+FB-01307,ORD-02596,3.0,Dine-in,takeaway box neat.
+FB-01308,ORD-02598,5.0,Dine-in,"friendly staff, seasonal menu."
+FB-01309,ORD-02600,4.0,Dine-in,seasonal course.
+FB-01310,ORD-02601,5.0,Dine-in,"tea pairing, lovely garden vibe."
+FB-01311,ORD-02603,4.0,Dine-in,gentle music.
+FB-01312,ORD-02604,5.0,Dine-in,"seasonal course, clean presentation."
+FB-01313,ORD-02605,3.0,Dine-in,long wait.
+FB-01314,ORD-02614,2.0,Delivery,limited parking.
+FB-01315,ORD-02615,5.0,Dine-in,"serene, MASSHIRO set."
+FB-01316,ORD-02616,4.0,Dine-in,white peach parfait.
+FB-01317,ORD-02620,2.0,Dine-in,pricey for portion.
+FB-01318,ORD-02624,4.0,Dine-in,warm service.
+FB-01319,ORD-02625,5.0,Dine-in,"refined, great hojicha latte."
+FB-01320,ORD-02626,3.0,Dine-in,
+FB-01321,ORD-02629,5.0,Dine-in,"calm atmosphere, MASSHIRO set."
+FB-01322,ORD-02631,5.0,Dine-in,"warm service, serene."
+FB-01323,ORD-02633,5.0,Dine-in,"refined, serene."
+FB-01324,ORD-02634,5.0,Dine-in,"warm service, white peach parfait."
+FB-01325,ORD-02635,2.0,Dine-in,"noisy table, pricey for portion."
+FB-01326,ORD-02638,3.0,Dine-in,convenient.
+FB-01327,ORD-02642,4.0,Dine-in,seasonal course.
+FB-01328,ORD-02643,4.0,Delivery,convenient.
+FB-01329,ORD-02645,5.0,Dine-in,"tea pairing, seasonal course."
+FB-01330,ORD-02646,5.0,Delivery,"beautiful plating, calm atmosphere."
+FB-01331,ORD-02650,5.0,Dine-in,"MASSHIRO set, seasonal menu."
+FB-01332,ORD-02653,3.0,Dine-in,decent portion.
+FB-01333,ORD-02654,4.0,Dine-in,near station.
+FB-01334,ORD-02655,5.0,Dine-in,"seasonal course, clean presentation."
+FB-01335,ORD-02657,1.0,Dine-in,noisy table.
+FB-01336,ORD-02658,5.0,Delivery,"gentle music, great hojicha latte."
+FB-01337,ORD-02659,5.0,Dine-in,"muscat jelly, lovely garden vibe."
+FB-01338,ORD-02660,4.0,Delivery,seasonal course.
+FB-01339,ORD-02663,4.0,Dine-in,clean presentation.
+FB-01340,ORD-02665,5.0,Delivery,"fresh sashimi, quiet room."
+FB-01341,ORD-02666,3.0,Dine-in,good value.
+FB-01342,ORD-02669,5.0,Dine-in,"serene, seasonal menu."
+FB-01343,ORD-02673,5.0,Dine-in,"terrace, seasonal course."
+FB-01344,ORD-02674,4.0,Dine-in,white peach parfait.
+FB-01345,ORD-02675,4.0,Delivery,gentle music.
+FB-01346,ORD-02677,5.0,Dine-in,"tea pairing, gentle music."
+FB-01347,ORD-02678,5.0,Dine-in,"tea pairing, soft light."
+FB-01348,ORD-02679,3.0,Dine-in,long wait.
+FB-01349,ORD-02681,4.0,Dine-in,soft light.
+FB-01350,ORD-02687,5.0,Dine-in,"gentle music, white peach parfait."
+FB-01351,ORD-02689,5.0,Dine-in,"refined, white peach parfait."
+FB-01352,ORD-02690,5.0,Dine-in,"great hojicha latte, gentle music."
+FB-01353,ORD-02691,5.0,Delivery,"seasonal menu, great hojicha latte."
+FB-01354,ORD-02693,5.0,Dine-in,"seasonal menu, terrace."
+FB-01355,ORD-02695,4.0,Dine-in,friendly staff.
+FB-01356,ORD-02696,1.0,Dine-in,long wait.
+FB-01357,ORD-02697,5.0,Dine-in,"clean presentation, fresh sashimi."
+FB-01358,ORD-02699,5.0,Delivery,"gentle music, lovely garden vibe."
+FB-01359,ORD-02704,2.0,Delivery,"staff looked rushed, order mixup."
+FB-01360,ORD-02705,3.0,Dine-in,good value.
+FB-01361,ORD-02710,4.0,Dine-in,terrace.
+FB-01362,ORD-02712,4.0,Dine-in,warm service.
+FB-01363,ORD-02714,5.0,Dine-in,"white peach parfait, lovely garden vibe."
+FB-01364,ORD-02715,3.0,Dine-in,convenient.
+FB-01365,ORD-02720,4.0,Delivery,serene.
+FB-01366,ORD-02721,5.0,Dine-in,"terrace, warm service."
+FB-01367,ORD-02724,4.0,Dine-in,seasonal course.
+FB-01368,ORD-02725,3.0,Dine-in,nice location.
+FB-01369,ORD-02730,5.0,Dine-in,"terrace, soft light."
+FB-01370,ORD-02731,2.0,Dine-in,long wait.
+FB-01371,ORD-02733,4.0,Dine-in,clean presentation.
+FB-01372,ORD-02736,4.0,Dine-in,fresh sashimi.
+FB-01373,ORD-02738,5.0,Dine-in,"MASSHIRO set, seasonal menu."
+FB-01374,ORD-02740,3.0,Dine-in,near station.
+FB-01375,ORD-02743,5.0,Dine-in,"seasonal course, friendly staff."
+FB-01376,ORD-02744,5.0,Dine-in,"tea pairing, calm atmosphere."
+FB-01377,ORD-02746,1.0,Delivery,late delivery.
+FB-01378,ORD-02747,5.0,Dine-in,"seasonal menu, beautiful plating."
+FB-01379,ORD-02748,4.0,Dine-in,near station.
+FB-01380,ORD-02749,5.0,Dine-in,"refined, seasonal menu."
+FB-01381,ORD-02753,5.0,Dine-in,"quiet room, serene."
+FB-01382,ORD-02759,4.0,Dine-in,tea pairing.
+FB-01383,ORD-02760,5.0,Dine-in,"gentle music, lovely garden vibe."
+FB-01384,ORD-02761,4.0,Dine-in,convenient.
+FB-01385,ORD-02762,4.0,Dine-in,great hojicha latte.
+FB-01386,ORD-02763,3.0,Dine-in,near station.
+FB-01387,ORD-02765,2.0,Dine-in,parking hard.
+FB-01388,ORD-02766,4.0,Delivery,good value.
+FB-01389,ORD-02767,4.0,Dine-in,convenient.
+FB-01390,ORD-02769,"3,0",Dine-in,convenient.
+FB-01391,ORD-02773,4.0,Dine-in,good value.
+FB-01392,ORD-02775,5.0,Dine-in,"terrace, friendly staff."
+FB-01393,ORD-02776,4.0,Dine-in,terrace.
+FB-01394,ORD-02777,3.0,Dine-in,family lunch.
+FB-01395,ORD-02780,4.0,Dine-in,family lunch.
+FB-01396,ORD-02782,2.0,Dine-in,pricey for portion.
+FB-01397,ORD-02784,5.0,Dine-in,"lovely garden vibe, clean presentation."
+FB-01398,ORD-02785,5.0,Delivery,"MASSHIRO set, terrace."
+FB-01399,ORD-02786,5.0,Dine-in,"muscat jelly, quiet room."
+FB-01400,ORD-02789,5.0,Delivery,"soft light, calm atmosphere."
+FB-01401,ORD-02791,5.0,Dine-in,"lovely garden vibe, quiet room."
+FB-01402,ORD-02792,5.0,Dine-in,"seasonal menu, serene."
+FB-01403,ORD-02793,1.0,Dine-in,"staff looked rushed, slow kitchen."
+FB-01404,ORD-02794,4.0,Dine-in,decent portion.
+FB-01405,ORD-02797,5.0,Dine-in,"clean presentation, beautiful plating."
+FB-01406,ORD-02800,5.0,Dine-in,"refined, seasonal course."
+FB-01407,ORD-02801,3.0,Delivery,weekend dinner.
+FB-01408,ORD-02802,5.0,Delivery,"serene, MASSHIRO set."
+FB-01409,ORD-02804,5.0,Dine-in,"beautiful plating, white peach parfait."
+FB-01410,ORD-02806,1.0,Dine-in,too crowded.
+FB-01411,ORD-02810,3.0,Delivery,weekend dinner.
+FB-01412,ORD-02811,4.0,Dine-in,lovely garden vibe.
+FB-01413,ORD-02814,4.0,Delivery,tea pairing.
+FB-01414,ORD-02815,5.0,Dine-in,"warm service, seasonal course."
+FB-01415,ORD-02817,5.0,Delivery,"calm atmosphere, quiet room."
+FB-01416,ORD-02818,5.0,Dine-in,"refined, MASSHIRO set."
+FB-01417,ORD-02819,4.0,Dine-in,soft light.
+FB-01418,ORD-02821,3.0,Dine-in,family lunch.
+FB-01419,ORD-02823,2.0,Delivery,pricey for portion.
+FB-01420,ORD-02826,3.0,Dine-in,nice location.
+FB-01421,ORD-02827,5.0,Delivery,"refined, muscat jelly."
+FB-01422,ORD-02828,5.0,Dine-in,"tea pairing, warm service."
+FB-01423,ORD-02829,4.0,Dine-in,warm service.
+FB-01424,ORD-02830,1.0,Dine-in,pricey for portion.
+FB-01425,ORD-02831,4.0,Dine-in,MASSHIRO set.
+FB-01426,ORD-02832,5.0,Dine-in,"terrace, seasonal course."
+FB-01427,ORD-02833,2.0,Dine-in,dish arrived cold.
+FB-01428,ORD-02835,5.0,Dine-in,"MASSHIRO set, lovely garden vibe."
+FB-01429,ORD-02842,5.0,Dine-in,"calm atmosphere, MASSHIRO set."
+FB-01430,ORD-02847,5.0,Dine-in,"clean presentation, white peach parfait."
+FB-01431,ORD-02849,3.0,Dine-in,long wait.
+FB-01432,ORD-02850,5.0,Dine-in,"fresh sashimi, gentle music."
+FB-01433,ORD-02852,3.0,Dine-in,slow kitchen.
+FB-01434,ORD-02854,4.0,Dine-in,decent portion.
+FB-01435,ORD-02861,3.0,Dine-in,good value.
+FB-01436,ORD-02863,5.0,Dine-in,"lovely garden vibe, seasonal menu."
+FB-01437,ORD-02864,3.0,Delivery,decent portion.
+FB-01438,ORD-02865,5.0,Dine-in,"great hojicha latte, seasonal course."
+FB-01439,ORD-02872,5.0,Dine-in,"MASSHIRO set, white peach parfait."
+FB-01440,ORD-02873,5.0,Dine-in,"refined, warm service."
+FB-01441,ORD-02874,4.0,Dine-in,decent portion.
+FB-01442,ORD-02875,4.0,Dine-in,seasonal course.
+FB-01443,ORD-02876,5.0,Dine-in,"friendly staff, refined."
+FB-01444,ORD-02880,5.0,Dine-in,"muscat jelly, clean presentation."
+FB-01445,ORD-02882,4.0,Dine-in,refined.
+FB-01446,ORD-02883,5.0,Dine-in,"fresh sashimi, terrace."
+FB-01447,ORD-02884,3.0,Delivery,decent portion.
+FB-01448,ORD-02885,3.0,Dine-in,slow kitchen.
+FB-01449,ORD-02886,5.0,Dine-in,"calm atmosphere, warm service."
+FB-01450,ORD-02887,3.0,Dine-in,slow kitchen.
+FB-01451,ORD-02889,5.0,Dine-in,"white peach parfait, great hojicha latte."
+FB-01452,ORD-02890,4.0,Delivery,tea pairing.
+FB-01453,ORD-02891,5.0,Delivery,"seasonal course, great hojicha latte."
+FB-01454,ORD-02892,5.0,Dine-in,"white peach parfait, tea pairing."
+FB-01455,ORD-02895,5.0,Dine-in,"tea pairing, warm service."
+FB-01456,ORD-02899,3.0,Delivery,good value.
+FB-01457,ORD-02900,3.0,Delivery,good value.
+FB-01458,ORD-02907,4.0,Dine-in,clean presentation.
+FB-01459,ORD-02908,3.0,Delivery,long wait.
+FB-01460,ORD-02909,3.0,Dine-in,family lunch.
+FB-01461,ORD-02912,4.0,Dine-in,weekend dinner.
+FB-01462,ORD-02913,5.0,Dine-in,"white peach parfait, soft light."
+FB-01463,ORD-02914,5.0,Dine-in,"lovely garden vibe, seasonal menu."
+FB-01464,ORD-02915,2.0,Dine-in,small portion.
+FB-01465,ORD-02916,5.0,Dine-in,
+FB-01466,ORD-02918,4.0,Dine-in,soft light.
+FB-01467,ORD-02921,3.0,Delivery,family lunch.
+FB-01468,ORD-02922,2.0,Dine-in,"slow kitchen, too crowded."
+FB-01469,ORD-02923,4.0,Delivery,nice location.
+FB-01470,ORD-02926,5.0,Dine-in,"serene, clean presentation."
+FB-01471,ORD-02927,5.0,Dine-in,"terrace, soft light."
+FB-01472,ORD-02928,5.0,Delivery,"serene, gentle music."
+FB-01473,ORD-02930,4.0,Dine-in,terrace.
+FB-01474,ORD-02935,5.0,Dine-in,"tea pairing, soft light."
+FB-01475,ORD-02939,5.0,Dine-in,"beautiful plating, fresh sashimi."
+FB-01476,ORD-02940,5.0,Dine-in,"lovely garden vibe, friendly staff."
+FB-01477,ORD-02941,5.0,Delivery,"tea pairing, lovely garden vibe."
+FB-01478,ORD-02943,5.0,Dine-in,"fresh sashimi, quiet room."
+FB-01479,ORD-02944,5.0,Dine-in,"quiet room, beautiful plating."
+FB-01480,ORD-02946,5.0,Dine-in,"seasonal course, lovely garden vibe."
+FB-01481,ORD-02949,5.0,Dine-in,"muscat jelly, serene."
+FB-01482,ORD-02950,3.0,Delivery,long wait.
+FB-01483,ORD-02951,3.0,Dine-in,decent portion.
+FB-01484,ORD-02952,4.0,Dine-in,tea pairing.
+FB-01485,ORD-02955,5.0,Dine-in,"soft light, terrace."
+FB-01486,ORD-02957,5.0,Dine-in,"clean presentation, serene."
+FB-01487,ORD-02958,5.0,Dine-in,"friendly staff, fresh sashimi."
+FB-01488,ORD-02959,4.0,Dine-in,calm atmosphere.
+FB-01489,ORD-02960,3.0,Dine-in,family lunch.
+FB-01490,ORD-02961,4.0,Dine-in,lovely garden vibe.
+FB-01491,ORD-02963,5.0,Dine-in,"beautiful plating, quiet room."
+FB-01492,ORD-02964,3.0,Dine-in,good value.
+FB-01493,ORD-02968,5.0,Dine-in,"great hojicha latte, seasonal menu."
+FB-01494,ORD-02969,5.0,Delivery,"warm service, MASSHIRO set."
+FB-01495,ORD-02970,3.0,Dine-in,good value.
+FB-01496,ORD-02975,5.0,Dine-in,"seasonal course, serene."
+FB-01497,ORD-02978,5.0,Delivery,"beautiful plating, seasonal menu."
+FB-01498,ORD-02980,5.0,Dine-in,"great hojicha latte, seasonal course."
+FB-01499,ORD-02987,4.0,Delivery,takeaway box neat.
+FB-01500,ORD-02989,4.0,Dine-in,takeaway box neat.
+FB-01501,ORD-02990,5.0,Dine-in,"friendly staff, soft light."
+FB-01502,ORD-02993,5.0,Dine-in,"lovely garden vibe, muscat jelly."
+FB-01503,ORD-02994,5.0,Delivery,"terrace, serene."
+FB-01504,ORD-02995,3.0,Dine-in,too crowded.
+FB-01505,ORD-02997,4.0,Dine-in,calm atmosphere.
+FB-01506,ORD-02998,1.0,Dine-in,"too crowded, long wait."
+FB-01507,ORD-03000,4.0,Delivery,terrace.
+FB-01508,ORD-03001,2.0,Dine-in,"order mixup, pricey for portion."
+FB-01509,ORD-03003,5.0,Dine-in,"MASSHIRO set, terrace."
+FB-01510,ORD-03004,5.0,Dine-in,"gentle music, beautiful plating."
+FB-01511,ORD-03005,4.0,Dine-in,gentle music.
+FB-01512,ORD-03008,4.0,Dine-in,weekend dinner.
+FB-01513,ORD-03009,3.0,Dine-in,long wait.
+FB-01514,ORD-03010,4.0,Dine-in,seasonal menu.
+FB-01515,ORD-03015,5.0,Dine-in,"serene, refined."
+FB-01516,ORD-03018,5.0,Dine-in,"great hojicha latte, calm atmosphere."
+FB-01517,ORD-03019,5.0,Delivery,"clean presentation, friendly staff."
+FB-01518,ORD-03020,5.0,Dine-in,"muscat jelly, terrace."
+FB-01519,ORD-03023,4.0,Dine-in,tea pairing.
+FB-01520,ORD-03024,5.0,Dine-in,"great hojicha latte, fresh sashimi."
+FB-01521,ORD-03026,1.0,Dine-in,late delivery.
+FB-01522,ORD-03027,4.0,Dine-in,tea pairing.
+FB-01523,ORD-03031,3.0,Dine-in,long wait.
+FB-01524,ORD-03032,1.0,Delivery,parking hard.
+FB-01525,ORD-03033,4.0,Dine-in,terrace.
+FB-01526,ORD-03035,3.0,Dine-in,long wait.
+FB-01527,ORD-03045,4.0,Dine-in,near station.
+FB-01528,ORD-03049,3.0,Dine-in,good value.
+FB-01529,ORD-03056,2.0,Dine-in,"staff looked rushed, slow kitchen."
+FB-01530,ORD-03057,4.0,Dine-in,great hojicha latte.
+FB-01531,ORD-03062,5.0,Dine-in,"tea pairing, white peach parfait."
+FB-01532,ORD-03063,5.0,Dine-in,"muscat jelly, terrace."
+FB-01533,ORD-03064,5.0,Dine-in,"great hojicha latte, fresh sashimi."
+FB-01534,ORD-03065,5.0,Dine-in,"clean presentation, calm atmosphere."
+FB-01535,ORD-03068,5.0,Dine-in,"gentle music, beautiful plating."
+FB-01536,ORD-03069,3.0,Delivery,good value.
+FB-01537,ORD-03071,5.0,Dine-in,"refined, warm service."
+FB-01538,ORD-03073,3.0,Dine-in,good value.
+FB-01539,ORD-03075,1.0,Delivery,small portion.
+FB-01540,ORD-03076,3.0,Delivery,takeaway box neat.
+FB-01541,ORD-03078,4.0,Dine-in,lovely garden vibe.
+FB-01542,ORD-03079,4.0,Delivery,convenient.
+FB-01543,ORD-03087,1.0,Delivery,"limited parking, cold rice."
+FB-01544,ORD-03088,5.0,Dine-in,"serene, muscat jelly."
+FB-01545,ORD-03089,5.0,Dine-in,"calm atmosphere, quiet room."
+FB-01546,ORD-03090,5.0,Dine-in,"MASSHIRO set, calm atmosphere."
+FB-01547,ORD-03097,4.0,Dine-in,clean presentation.
+FB-01548,ORD-03098,"5,0",Dine-in,"lovely garden vibe, friendly staff."
+FB-01549,ORD-03102,5.0,Dine-in,"calm atmosphere, warm service."
+FB-01550,ORD-03103,4.0,Dine-in,weekend dinner.
+FB-01551,ORD-03107,1.0,Dine-in,"pricey for portion, dish arrived cold."
+FB-01552,ORD-03108,5.0,Dine-in,"gentle music, tea pairing."
+FB-01553,ORD-03109,5.0,Dine-in,"terrace, beautiful plating."
+FB-01554,ORD-03111,1.0,Dine-in,"order mixup, staff looked rushed."
+FB-01555,ORD-03113,5.0,Dine-in,"terrace, seasonal course."
+FB-01556,ORD-03114,5.0,Dine-in,"seasonal menu, muscat jelly."
+FB-01557,ORD-03115,5.0,Dine-in,"seasonal menu, tea pairing."
+FB-01558,ORD-03118,3.0,Dine-in,family lunch.
+FB-01559,ORD-03122,5.0,Dine-in,"soft light, friendly staff."
+FB-01560,ORD-03123,4.0,Dine-in,muscat jelly.
+FB-01561,ORD-03125,3.0,Dine-in,long wait.
+FB-01562,ORD-03126,"5,0",Dine-in,"serene, calm atmosphere."
+FB-01563,ORD-03129,4.0,Dine-in,seasonal course.
+FB-01564,ORD-03130,5.0,Dine-in,"friendly staff, tea pairing."
+FB-01565,ORD-03134,3.0,Dine-in,small portion.
+FB-01566,ORD-03136,4.0,Dine-in,quiet room.
+FB-01567,ORD-03140,3.0,Dine-in,long wait.
+FB-01568,ORD-03142,3.0,Dine-in,takeaway box neat.
+FB-01569,ORD-03143,1.0,Dine-in,"staff looked rushed, limited parking."
+FB-01570,ORD-03144,5.0,Dine-in,"muscat jelly, quiet room."
+FB-01571,ORD-03145,2.0,Dine-in,cold rice.
+FB-01572,ORD-03147,1.0,Dine-in,"small portion, dish arrived cold."
+FB-01573,ORD-03148,5.0,Dine-in,"lovely garden vibe, terrace."
+FB-01574,ORD-03149,3.0,Dine-in,good value.
+FB-01575,ORD-03150,5.0,Dine-in,"serene, fresh sashimi."
+FB-01576,ORD-03153,3.0,Dine-in,convenient.
+FB-01577,ORD-03154,5.0,Delivery,"quiet room, white peach parfait."
+FB-01578,ORD-03155,4.0,Dine-in,gentle music.
+FB-01579,ORD-03158,5.0,Dine-in,"great hojicha latte, gentle music."
+FB-01580,ORD-03161,5.0,Dine-in,"MASSHIRO set, beautiful plating."
+FB-01581,ORD-03165,3.0,Dine-in,family lunch.
+FB-01582,ORD-03166,5.0,Dine-in,"seasonal course, tea pairing."
+FB-01583,ORD-03167,3.0,Dine-in,family lunch.
+FB-01584,ORD-03168,3.0,Dine-in,convenient.
+FB-01585,ORD-03169,5.0,Dine-in,"quiet room, lovely garden vibe."
+FB-01586,ORD-03170,2.0,Dine-in,"noisy table, too crowded."
+FB-01587,ORD-03172,1.0,Dine-in,noisy table.
+FB-01588,ORD-03173,5.0,Dine-in,"seasonal course, soft light."
+FB-01589,ORD-03175,5.0,Delivery,"beautiful plating, soft light."
+FB-01590,ORD-03177,5.0,Delivery,"refined, calm atmosphere."
+FB-00982,ORD-01946,2.0,Dine-in,"staff looked rushed, late delivery."
+FB-01202,ORD-02379,2.0,Dine-in,"parking hard, order mixup."
+FB-00481,ORD-00956,4.0,Dine-in,MASSHIRO set.
+FB-01122,ORD-02218,4.0,Dine-in,beautiful plating.
+FB-00724,ORD-01427,4.0,Dine-in,terrace.
+FB-00009,ORD-00021,4.0,Dine-in,beautiful plating.
+FB-00692,ORD-01367,4.0,Dine-in,warm service.
+FB-01533,ORD-03064,5.0,Dine-in,"great hojicha latte, fresh sashimi."
+FB-00533,ORD-01059,5.0,Dine-in,"soft light, great hojicha latte."
+FB-00378,ORD-00752,4.0,Dine-in,

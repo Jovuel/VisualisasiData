@@ -1,0 +1,4 @@
+branch_id,branch_name,district,latitude,longitude,seats,opened_year,branch_type,note
+BR-01,KAZE no NIWA Omote,"Omote-cho 3-chome, Kita Ward, Okayama City",34.6578887,133.9282459,48,2023,Flagship,"dekat distrik belanja Omote-cho, zona kawasan pusat kota"
+BR-02,KAZE no NIWA Korakuen,"dekat Taman Korakuen, Kita Ward, Okayama City",34.66633,133.9373948,30,2024,Turis dan keluarga,dekat taman Korakuen dan Istana Okayama
+BR-03,KAZE no NIWA Kitanagase,"Kitanagase, Kita Ward, Okayama City",34.653128,133.8854614,24,2025,Kawasan pemukiman,dekat stasiun JR Kitanagase

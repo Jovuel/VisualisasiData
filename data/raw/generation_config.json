@@ -1,0 +1,29 @@
+{
+  "seed": 20261101,
+  "period": {
+    "start": "2026-10-05",
+    "end": "2026-11-01",
+    "days": 28
+  },
+  "fx_jpy_idr": 113.94,
+  "fx_source": "Investing.com JPY/IDR, rentang 30 November 2026 (113,70-114,19); nilai titik 113,94 dipatok sebagai parameter tetap",
+  "koordinat_sumber": "OpenStreetMap Nominatim (geocoding 27-30 November 2026)",
+  "tables": {
+    "branches": 3,
+    "tables": 33,
+    "menu_cost": 42,
+    "inventory": 44,
+    "reservations": 507,
+    "orders_raw": 3199,
+    "order_items_raw": 8675,
+    "feedback_raw": 1600
+  },
+  "distribusi": {
+    "jam": "gabungan dua Gaussian (puncak makan siang 12:00-13:30, makan malam 18:00-20:30) ditambah basis seragam",
+    "weekday": "faktor 0,84-1,36 (Senin terendah, Sabtu tertinggi)",
+    "kanal": "Dine-in 60-74%, Takeaway 16-24%, Delivery 10-16% per cabang",
+    "rating": "kategorial 1-5 condong tinggi (P(5)=0,52 bila tepat waktu)",
+    "prep": "lognormal sekitar target, perkalian kemacetan jam puncak 1,18 dan faktor kanal",
+    "penurunan": "BR-03 Kitanagase turun 40% pada 5 hari terakhir (skenario bisnis)"
+  }
+}

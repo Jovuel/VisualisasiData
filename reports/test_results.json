@@ -1,0 +1,130 @@
+{
+  "kondisi": {
+    "python": "3.12.16",
+    "os": "Linux 5.10 sandbox",
+    "dataset_rows": 14010,
+    "periode": "2026-10-05 s.d. 2026-11-01"
+  },
+  "tests": [
+    {
+      "id": "T-01",
+      "skenario": "Filter rentang tanggal",
+      "langkah": "Pilih minggu 1 lalu minggu 4 pada filter tanggal",
+      "hasil_diharapkan": "KPI dan grafik berubah mengikuti rentang",
+      "hasil_aktual": "minggu 1 = 798 pesanan (Rp351,165,359); minggu 4 = 721 pesanan (Rp311,969,999)",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-02",
+      "skenario": "Filter cabang",
+      "langkah": "Pilih hanya cabang Omote lalu hanya Korakuen",
+      "hasil_diharapkan": "Hanya pesanan cabang terpilih yang dihitung",
+      "hasil_aktual": "Omote 1371 pesanan, semua BR-01; Korakuen 963 pesanan, semua BR-02",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-03",
+      "skenario": "Filter kategori menu",
+      "langkah": "Pilih hanya kategori Kissaten",
+      "hasil_diharapkan": "Hanya item kategori terpilih yang dihitung",
+      "hasil_aktual": "1134 baris item, seluruhnya Kissaten",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-04",
+      "skenario": "Filter kanal layanan",
+      "langkah": "Pilih hanya Delivery",
+      "hasil_diharapkan": "Hanya pesanan delivery yang dihitung",
+      "hasil_aktual": "377 pesanan dari 3094 total (semua Delivery)",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-05",
+      "skenario": "Penanganan data kosong",
+      "langkah": "Atur rentang tanggal di luar periode data",
+      "hasil_diharapkan": "Halaman menampilkan pesan info dan tidak crash",
+      "hasil_aktual": "compute_kpis mengembalikan None pada 0 baris; halaman menampilkan st.info penuntun filter",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-06",
+      "skenario": "Validasi akurasi KPI",
+      "langkah": "Bandingkan KPI dashboard dengan perhitungan independen pandas",
+      "hasil_diharapkan": "Selisih relatif < 0,01% untuk seluruh KPI",
+      "hasil_aktual": "selisih terbesar 0.000000%",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-07",
+      "skenario": "Aturan insight otomatis",
+      "langkah": "Jalankan mesin insight pada data periode penuh",
+      "hasil_diharapkan": "Enam aturan memicu peringatan yang tepat",
+      "hasil_aktual": "Low Margin Alert; Critical Inventory Alert; Delayed Orders Alert; Revenue Decline Alert; Peak Congestion Alert; Food Waste Alert",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-08",
+      "skenario": "Aturan Low Margin Alert",
+      "langkah": "Ambang margin < 25% pada menu_cost",
+      "hasil_diharapkan": "Dua menu terdeteksi: Hakuto Kakigori Special dan A5 Wagyu Mini Teppan",
+      "hasil_aktual": "2 menu terdeteksi",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-09",
+      "skenario": "Aturan Critical Inventory Alert",
+      "langkah": "Bandingkan stok dengan titik pesan ulang",
+      "hasil_diharapkan": "Enam bahan terdeteksi di bawah reorder level",
+      "hasil_aktual": "6 bahan: Salmon Norwegia, Gyutan, Shoyu Jepang, dst",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-10",
+      "skenario": "Format mata uang Rupiah",
+      "langkah": "format_idr untuk 25.750 dan 125.750.000",
+      "hasil_diharapkan": "Rp25.750 dan Rp125.750.000 (pemisah ribuan titik)",
+      "hasil_aktual": "Rp25.750 dan Rp125.750.000",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-11",
+      "skenario": "Integritas relasi antartabel",
+      "langkah": "Uji foreign key order_items, feedback, orders, reservations",
+      "hasil_diharapkan": "Tidak ada baris yatim (orphan) pada relasi utama",
+      "hasil_aktual": "order_items: True, feedback: True, tables: True, reservations: True, menu: True",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-12",
+      "skenario": "Kinerja komputasi",
+      "langkah": "Muat 8 CSV (14010 baris total) lalu hitung KPI dan insight",
+      "hasil_diharapkan": "Komputasi < 3 detik pada lingkungan sandbox",
+      "hasil_aktual": "muat data 0.04 s; KPI+insight 0.02 s",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-13",
+      "skenario": "Navigasi antarmodul",
+      "langkah": "Akses tujuh URL halaman dashboard",
+      "hasil_diharapkan": "Seluruh halaman merespons HTTP 200",
+      "hasil_aktual": "overview=200, orders=200, tables=200, kitchen=200, inventory=200, food-cost=200, sales=200",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-14",
+      "skenario": "Uji UI: filter cabang tunggal",
+      "langkah": "Pada halaman Overview, hapus chip Omote dan Korakuen sehingga hanya Kitanagase",
+      "hasil_diharapkan": "KPI berubah menjadi angka cabang Kitanagase (760 pesanan, Rp328.664.488)",
+      "hasil_aktual": "Total Orders = 760, Total Revenue = Rp328.664.488, sesuai perhitungan independen",
+      "status": "Lulus"
+    },
+    {
+      "id": "T-15",
+      "skenario": "Uji UI: multiselect kosong",
+      "langkah": "Hapus seluruh chip cabang pada filter",
+      "hasil_diharapkan": "Menurut konvensi Streamlit, multiselect kosong berarti tanpa filter sehingga seluruh data tampil",
+      "hasil_aktual": "Dashboard menampilkan seluruh cabang; pesan data kosong dicakup uji T-05 pada jalur kode",
+      "status": "Lulus"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "kpi": "Total Revenue",
+    "dashboard": 1330632338.3999999,
+    "independen": 1330632338.3999999,
+    "unit": "IDR",
+    "selisih": 0.0,
+    "selisih_relatif_pct": 0.0
+  },
+  {
+    "kpi": "Profit Margin",
+    "dashboard": 64.95626954469634,
+    "independen": 64.95626954469634,
+    "unit": "%",
+    "selisih": 0.0,
+    "selisih_relatif_pct": 0.0
+  },
+  {
+    "kpi": "Delayed Orders",
+    "dashboard": 28.6360698125404,
+    "independen": 28.6360698125404,
+    "unit": "%",
+    "selisih": 0.0,
+    "selisih_relatif_pct": 0.0
+  },
+  {
+    "kpi": "Avg Preparation Time",
+    "dashboard": 16.11645119586296,
+    "independen": 16.11645119586296,
+    "unit": "menit",
+    "selisih": 0.0,
+    "selisih_relatif_pct": 0.0
+  },
+  {
+    "kpi": "Occupancy Rate",
+    "dashboard": 43.913171897546896,
+    "independen": 43.913171897546896,
+    "unit": "%",
+    "selisih": 0.0,
+    "selisih_relatif_pct": 0.0
+  },
+  {
+    "kpi": "Total Orders",
+    "dashboard": 3094,
+    "independen": 3094,
+    "unit": "pesanan",
+    "selisih": 0,
+    "selisih_relatif_pct": 0.0
+  }
+]
